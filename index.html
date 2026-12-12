@@ -95,7 +95,9 @@
           <span>Mubin Akib</span></a
         >
         <nav aria-label="Main navigation">
-          <a href="#work" data-show-work="all">Work</a><a href="#work" data-show-work="design">Design</a><a href="#experience">Experience</a>
+          <a href="#work">Work</a>
+          <a href="#design-work">Design</a>
+          <a href="#experience">Experience</a>
           <a class="header-contact" href="#contact"
             >Contact</a
           >
@@ -113,11 +115,8 @@
             systems, and working applications.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="#work" data-show-work="all"
-              >Explore my work</a
-            ><a class="text-link" href="#experience"
-              >Work experience</a
-            >
+            <a class="button primary" href="#build-work">View full-stack work</a>
+            <a class="text-link" href="#design-work">View design work</a>
           </div>
         </div>
         <figure class="portrait">
@@ -133,26 +132,10 @@
       <section class="work container" id="work" aria-labelledby="work-title">
         <div class="section-heading">
           <h2 id="work-title">Selected work</h2>
-          <div
-            class="work-filter"
-            role="group"
-            aria-label="Filter selected work"
-          >
-            <button type="button" data-filter="all" aria-pressed="true">
-              All work
-            </button>
-            <button type="button" data-filter="build" aria-pressed="false">
-              Full-stack
-            </button>
-            <button type="button" data-filter="design" aria-pressed="false">
-              UI/UX
-            </button>
-          </div>
-          <p class="sr-only" id="work-results" role="status"></p>
         </div>
         <section
           class="work-group"
-          data-work-group="build"
+          id="build-work"
           aria-labelledby="build-title"
         >
           <h3 class="group-title" id="build-title">Full-stack applications</h3>
@@ -323,7 +306,7 @@
         </section>
         <section
           class="work-group"
-          data-work-group="design"
+          id="design-work"
           aria-labelledby="design-title"
         >
           <h3 class="group-title" id="design-title">UI/UX design</h3>
@@ -638,7 +621,6 @@
             applications are confidential and require permission to share
             publicly.
           </p>
-          <a class="text-link linkedin-link" href="https://www.linkedin.com/in/abdullah-al-mubin-akib/">View LinkedIn profile</a>
           <div class="experience-list">
             <article class="experience-row">
               <div>
@@ -703,35 +685,36 @@
               </div>
             </article>
           </div>
-        </div>
-      </section>
-      <section class="expertise container" id="tools" aria-labelledby="tools-title">
-        <div class="section-heading">
-          <h2 id="tools-title">Tools &amp; expertise</h2>
-        </div>
-        <div class="tool-display">
-          <input class="tool-toggle" type="checkbox" id="pause-tools" />
-          <label class="tool-toggle-label" for="pause-tools">Pause scrolling</label>
-          <div class="tool-lanes">
-            <div class="tool-lane">
-              <h3>Product design and development</h3>
-              <div class="tool-viewport">
-                <div class="tool-track">
-                  <ul class="tool-list"><li>Figma</li><li>FigJam</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>Node.js</li><li>Tailwind CSS</li><li>Sanity</li><li>Supabase</li><li>PostgreSQL</li></ul>
-                  <ul class="tool-list tool-repeat" aria-hidden="true"><li>Figma</li><li>FigJam</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>Node.js</li><li>Tailwind CSS</li><li>Sanity</li><li>Supabase</li><li>PostgreSQL</li></ul>
-                </div>
-              </div>
+          <a class="text-link linkedin-link" href="https://www.linkedin.com/in/abdullah-al-mubin-akib/">View LinkedIn profile</a>
+          <section class="expertise" id="tools" aria-labelledby="tools-title">
+            <h3 id="tools-title">Tools &amp; expertise</h3>
+            <div class="tool-viewport" tabindex="0" role="region" aria-label="Design and development tools">
+              <ul class="tool-list">
+                <li><svg role="img" aria-label="Figma and FigJam" width="32" height="32"><use href="./assets/tool-logos.svg#figma"></use></svg></li>
+                <li><svg role="img" aria-label="TypeScript" width="32" height="32"><use href="./assets/tool-logos.svg#typescript"></use></svg></li>
+                <li><svg role="img" aria-label="React" width="32" height="32"><use href="./assets/tool-logos.svg#react"></use></svg></li>
+                <li><svg role="img" aria-label="Next.js" width="32" height="32"><use href="./assets/tool-logos.svg#nextjs"></use></svg></li>
+                <li><svg role="img" aria-label="Node.js" width="32" height="32"><use href="./assets/tool-logos.svg#nodejs"></use></svg></li>
+                <li><svg role="img" aria-label="Tailwind CSS" width="32" height="32"><use href="./assets/tool-logos.svg#tailwind"></use></svg></li>
+                <li><svg role="img" aria-label="Sanity" width="32" height="32"><use href="./assets/tool-logos.svg#sanity"></use></svg></li>
+                <li><svg role="img" aria-label="Supabase" width="32" height="32"><use href="./assets/tool-logos.svg#supabase"></use></svg></li>
+                <li><svg role="img" aria-label="PostgreSQL" width="32" height="32"><use href="./assets/tool-logos.svg#postgresql"></use></svg></li>
+              </ul>
             </div>
-            <div class="tool-lane">
-              <h3>AI, automation and delivery</h3>
-              <div class="tool-viewport">
-                <div class="tool-track">
-                  <ul class="tool-list"><li>OpenAI API</li><li>Claude API</li><li>Claude Code</li><li>Codex</li><li>n8n</li><li>Notion</li><li>GitHub</li><li>Docker</li><li>Vercel</li></ul>
-                  <ul class="tool-list tool-repeat" aria-hidden="true"><li>OpenAI API</li><li>Claude API</li><li>Claude Code</li><li>Codex</li><li>n8n</li><li>Notion</li><li>GitHub</li><li>Docker</li><li>Vercel</li></ul>
-                </div>
-              </div>
+            <div class="tool-viewport" tabindex="0" role="region" aria-label="AI, automation and delivery tools">
+              <ul class="tool-list">
+                <li><svg role="img" aria-label="OpenAI API" width="32" height="32"><use href="./assets/tool-logos.svg#openai"></use></svg></li>
+                <li><svg role="img" aria-label="Claude API" width="32" height="32"><use href="./assets/tool-logos.svg#anthropic"></use></svg></li>
+                <li><svg role="img" aria-label="Claude Code" width="32" height="32"><use href="./assets/tool-logos.svg#claude-code"></use></svg></li>
+                <li><svg role="img" aria-label="Codex" width="32" height="32"><use href="./assets/tool-logos.svg#codex"></use></svg></li>
+                <li><svg role="img" aria-label="n8n" width="32" height="32"><use href="./assets/tool-logos.svg#n8n"></use></svg></li>
+                <li><svg role="img" aria-label="Notion" width="32" height="32"><use href="./assets/tool-logos.svg#notion"></use></svg></li>
+                <li><svg role="img" aria-label="GitHub" width="32" height="32"><use href="./assets/tool-logos.svg#github"></use></svg></li>
+                <li><svg role="img" aria-label="Docker" width="32" height="32"><use href="./assets/tool-logos.svg#docker"></use></svg></li>
+                <li><svg role="img" aria-label="Vercel" width="32" height="32"><use href="./assets/tool-logos.svg#vercel"></use></svg></li>
+              </ul>
             </div>
-          </div>
+          </section>
         </div>
       </section>
       <section
