@@ -718,3 +718,42 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
   .tool-list li:hover svg { transform: none; }
 }
+
+.testimonials {
+  padding-top: clamp(48px, 7vw, 82px);
+}
+.testimonials .section-heading {
+  align-items: baseline;
+}
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+.testimonial {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 0;
+  padding: clamp(18px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--white);
+}
+.testimonial blockquote {
+  margin: 0;
+  font-size: clamp(1rem, 1.8vw, 1.19rem);
+}
+.testimonial figcaption {
+  display: grid;
+  gap: 4px;
+  font-size: .9rem;
+}
+.testimonial figcaption span {
+  color: var(--muted);
+}
+@media (max-width: 620px) {
+  .testimonial-grid { grid-template-columns: 1fr; }
+}
