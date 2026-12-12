@@ -188,19 +188,27 @@ const filter = document.querySelector(".work-filter");
 const work = document.querySelectorAll("[data-work-group]");
 const results = document.querySelector("#work-results");
 
-filter.addEventListener("click", (event) => {
-  const button = event.target.closest("button");
-  if (!button) return;
-
-  const category = button.dataset.filter;
+function selectWork(category) {
+  let label = "";
   filter.querySelectorAll("button").forEach((item) => {
-    item.setAttribute("aria-pressed", String(item === button));
+    const selected = item.dataset.filter === category;
+    item.setAttribute("aria-pressed", String(selected));
+    if (selected) label = item.textContent.trim();
   });
 
   work.forEach((section) => {
     section.hidden = category !== "all" && section.dataset.workGroup !== category;
   });
-  results.textContent = category === "all" ? "Showing all work" : `Showing ${button.textContent}`;
+  results.textContent = `Showing ${label}`;
+}
+
+filter.addEventListener("click", (event) => {
+  const button = event.target.closest("button");
+  if (button) selectWork(button.dataset.filter);
+});
+
+document.querySelectorAll("[data-show-work]").forEach((link) => {
+  link.addEventListener("click", () => selectWork(link.dataset.showWork));
 });
 
 if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
