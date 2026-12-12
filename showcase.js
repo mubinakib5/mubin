@@ -54,7 +54,7 @@ const dialog = document.querySelector(".preview-dialog");
 if (typeof dialog.showModal === "function") {
   const title = dialog.querySelector("h2");
   const image = dialog.querySelector("img");
-  document.querySelectorAll("#build-work .project").forEach((project) => {
+  document.querySelectorAll("#build-work .project, .featured-projects .project").forEach((project) => {
     const original = project.querySelector(".project-visual img");
     const link = project.querySelector(".project-copy .text-link");
     const name = project.querySelector("h4").textContent.trim();
