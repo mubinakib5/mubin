@@ -45,14 +45,9 @@
       name="twitter:image"
       content="https://amubin.vercel.app/assets/profile-hero.jpg"
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./framer-layout.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -83,59 +78,148 @@
       }
     </script>
   </head>
-  <body>
-    <div class="reading-progress" aria-hidden="true"></div>
+  <body class="framer-layout">
     <a class="skip" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="wordmark" href="#" aria-label="Abdullah Al Mubin, home"
-          ><img class="mark" src="./favicon.svg" alt="" width="42" height="42" />
-          <span>Mubin Akib</span></a
-        >
-        <nav aria-label="Main navigation">
-          <a href="#work">Work</a>
-          <a href="#design-work">Design</a>
-          <a href="#experience">Experience</a>
-          <a class="header-contact" href="#contact"
-            >Contact</a
-          >
-        </nav>
-      </div>
+    <header class="framer-header">
+      <button class="framer-menu" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Toggle navigation" hidden><span></span><span></span></button>
+      <nav class="framer-nav" id="site-navigation" aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About</a>
+        <a href="#tools">Stack</a>
+        <a href="#services">Services</a>
+        <a href="#work">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </header>
     <main id="main">
-      <div class="hero-backdrop">
-        <section class="hero container showcase-hero" aria-labelledby="hero-title">
-          <div class="hero-copy">
-            <p class="eyebrow hero-name"><img src="./assets/profile-hero.webp" alt="" width="42" height="42" /> Abdullah Al Mubin</p>
-            <h1 id="hero-title">I design and build <em>web products.</em></h1>
-            <p class="intro">I’m a UI/UX designer and full-stack developer. Explore the websites I’ve shipped, the interfaces I’ve designed, and the visual work behind them.</p>
-            <div class="hero-actions">
-              <a class="button primary" href="#work">Explore selected work</a>
-              <a class="text-link" href="#design-work">Design gallery</a>
-            </div>
-            <nav class="hero-profiles" aria-label="Design portfolios">
-              <a href="https://www.behance.net/mubinakib">Behance</a>
-              <a href="https://dribbble.com/mubin_akib">Dribbble</a>
-            </nav>
-          </div>
-          <div class="hero-showcase" aria-label="Featured projects">
-            <div class="showcase-plane" aria-hidden="true"></div>
-            <div class="showcase-depth">
-              <a class="showcase-frame showcase-frame-live" href="#forgenest">
-                <img src="./assets/work/forgenest.webp" alt="" width="1120" height="739" fetchpriority="high" />
-                <span>ForgeNest <small>Live website</small></span>
-              </a>
-              <a class="showcase-frame showcase-frame-design" href="#autobizz-shopify">
-                <img src="./assets/work/autobizz-shopify.webp" alt="" width="1120" height="739" />
-                <span>AutoBizz <small>Design &amp; development</small></span>
-              </a>
-            </div>
-          </div>
-        </section>
-      </div>
+      <section class="framer-hero" id="home" aria-labelledby="hero-title">
+        <div class="framer-shapes" aria-hidden="true">
+          <img class="shape shape-pyramid" src="assets/pyramid.webp" alt="" width="220" height="220" />
+          <img class="shape shape-sphere" src="assets/sphere.webp" alt="" width="220" height="220" />
+          <img class="shape shape-cylinder" src="assets/cylinder.webp" alt="" width="220" height="220" />
+          <img class="shape shape-star" src="assets/star.webp" alt="" width="220" height="220" />
+          <img class="shape shape-lime" src="assets/lime.webp" alt="" width="220" height="220" />
+          <img class="shape shape-cube" src="assets/cube.webp" alt="" width="220" height="220" />
+        </div>
+        <div class="framer-intro">
+          <h1 id="hero-title">Hi, I'm <em>Mubin</em>!</h1>
+          <p>UI/UX &amp; Full-Stack Development</p>
+          <img class="framer-portrait" src="assets/framer-portrait.webp" alt="Abdullah Al Mubin" width="280" height="280" fetchpriority="high" />
+          <a class="framer-proof" href="#recommendations"><span aria-hidden="true"><img src="assets/framer-avatar-1.webp" alt="" width="29" height="29" /><img src="assets/framer-avatar-2.webp" alt="" width="29" height="29" /><img src="assets/framer-avatar-3.webp" alt="" width="29" height="29" /></span> Client recommendations</a>
+          <a class="framer-cta" href="#contact"><span>Let's Work Together!</span><span>Contact Me</span></a>
+        </div>
+      </section>
+      <section class="framer-section container" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About Me</h2>
+        <div class="framer-notes">
+          <p>I’m Abdullah Al Mubin, a UI/UX designer and full-stack developer. I turn user flows and Figma prototypes into responsive sites and working applications.</p>
+          <p>I build client websites, operational dashboards, and internal tools. My work spans Shopify storefront design, Next.js applications, and AI-powered workflow integrations.</p>
+          <p>I care about clear navigation, accessible interfaces, and reusable components that hold up as products grow.</p>
+        </div>
+      </section>
+      <section class="testimonials container" id="recommendations" aria-labelledby="recommendations-title">
+        <div class="section-heading">
+          <h2 id="recommendations-title">Kind words from clients</h2>
+          <a class="text-link linkedin-link" href="https://www.linkedin.com/in/abdullah-al-mubin-akib/details/recommendations/">Read on LinkedIn</a>
+        </div>
+        <div class="testimonial-grid">
+          <figure class="testimonial">
+            <blockquote cite="https://www.linkedin.com/in/abdullah-al-mubin-akib/details/recommendations/">
+              <p>“He brings a thoughtful eye to user experience and interface design, turning ideas into clear, polished outcomes.”</p>
+            </blockquote>
+            <figcaption>
+              <strong>Razib Shahrier</strong>
+              <span>Project Leader and COO</span>
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote cite="https://www.linkedin.com/in/abdullah-al-mubin-akib/details/recommendations/">
+              <p>“He brings strong versatility across different tools and frameworks, and he is always willing to jump into new tech stacks whenever a project calls for it.”</p>
+            </blockquote>
+            <figcaption>
+              <strong>Md. Hisham</strong>
+              <span>Project Manager, Automation &amp; Operations</span>
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote cite="https://www.linkedin.com/in/abdullah-al-mubin-akib/details/recommendations/">
+              <p>“Mubin brought fresh ideas, a solid grasp of user-centred design, and a keen attention to detail to every project. His designs were visually compelling, user-friendly, and always well-researched.”</p>
+            </blockquote>
+            <figcaption>
+              <strong>Md. Elius Hossen</strong>
+              <span>Software Engineer at Lexxify Inc</span>
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <blockquote cite="https://www.linkedin.com/in/abdullah-al-mubin-akib/details/recommendations/">
+              <p>“With expertise in both design and web development, he consistently contributes value and can lead teams to success.”</p>
+            </blockquote>
+            <figcaption>
+              <strong>Md Fahim Hossain</strong>
+              <span>Founder of Green Lead</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="framer-section container" id="tools" aria-labelledby="tools-title">
+        <h2 id="tools-title">My Stack</h2>
+        <ul class="framer-stack">
+          <li><svg role="img" aria-label="Figma and FigJam" width="32" height="32"><use href="./assets/tool-logos.svg#figma"></use></svg></li>
+          <li><svg role="img" aria-label="TypeScript" width="32" height="32"><use href="./assets/tool-logos.svg#typescript"></use></svg></li>
+          <li><svg role="img" aria-label="React" width="32" height="32"><use href="./assets/tool-logos.svg#react"></use></svg></li>
+          <li><svg role="img" aria-label="Next.js" width="32" height="32"><use href="./assets/tool-logos.svg#nextjs"></use></svg></li>
+          <li><svg role="img" aria-label="Node.js" width="32" height="32"><use href="./assets/tool-logos.svg#nodejs"></use></svg></li>
+          <li><svg role="img" aria-label="Tailwind CSS" width="32" height="32"><use href="./assets/tool-logos.svg#tailwind"></use></svg></li>
+          <li><svg role="img" aria-label="Sanity" width="32" height="32"><use href="./assets/tool-logos.svg#sanity"></use></svg></li>
+          <li><svg role="img" aria-label="Supabase" width="32" height="32"><use href="./assets/tool-logos.svg#supabase"></use></svg></li>
+          <li><svg role="img" aria-label="PostgreSQL" width="32" height="32"><use href="./assets/tool-logos.svg#postgresql"></use></svg></li>
+          <li><svg role="img" aria-label="OpenAI API" width="32" height="32"><use href="./assets/tool-logos.svg#openai"></use></svg></li>
+          <li><svg role="img" aria-label="Claude API" width="32" height="32"><use href="./assets/tool-logos.svg#anthropic"></use></svg></li>
+          <li><svg role="img" aria-label="Claude Code" width="32" height="32"><use href="./assets/tool-logos.svg#claude-code"></use></svg></li>
+          <li><svg role="img" aria-label="Codex" width="32" height="32"><use href="./assets/tool-logos.svg#codex"></use></svg></li>
+          <li><svg role="img" aria-label="n8n" width="32" height="32"><use href="./assets/tool-logos.svg#n8n"></use></svg></li>
+          <li><svg role="img" aria-label="Notion" width="32" height="32"><use href="./assets/tool-logos.svg#notion"></use></svg></li>
+          <li><svg role="img" aria-label="GitHub" width="32" height="32"><use href="./assets/tool-logos.svg#github"></use></svg></li>
+          <li><svg role="img" aria-label="Docker" width="32" height="32"><use href="./assets/tool-logos.svg#docker"></use></svg></li>
+          <li><svg role="img" aria-label="Vercel" width="32" height="32"><use href="./assets/tool-logos.svg#vercel"></use></svg></li>
+        </ul>
+      </section>
+      <section class="framer-section container" id="services" aria-labelledby="services-title">
+        <h2 id="services-title">Services</h2>
+        <div class="framer-services">
+          <details open>
+            <summary><span>01</span>Website Design &amp; Development</summary>
+            <p>I take websites from user flows and Figma prototypes through responsive development and deployment.</p>
+          </details>
+          <details>
+            <summary><span>02</span>Landing Page Design</summary>
+            <p>I design landing pages around the questions visitors need answered and the action they came to take.</p>
+          </details>
+          <details>
+            <summary><span>03</span>E-commerce Design</summary>
+            <p>I design storefronts and product pages to make browsing, comparison, and purchase decisions easier.</p>
+          </details>
+          <details>
+            <summary><span>04</span>Website Prototyping</summary>
+            <p>I prototype navigation, page states, and interactions in Figma before implementation.</p>
+          </details>
+          <details>
+            <summary><span>05</span>Responsive Design</summary>
+            <p>I adapt layouts, typography, and controls to work across desktop and mobile.</p>
+          </details>
+          <details>
+            <summary><span>06</span>CMS Integration</summary>
+            <p>I connect interfaces to content systems so teams can publish without editing the frontend.</p>
+          </details>
+          <details>
+            <summary><span>07</span>Design System Creation</summary>
+            <p>I define reusable components and states for consistent interfaces.</p>
+          </details>
+        </div>
+      </section>
       <section class="work container" id="work" aria-labelledby="work-title">
         <div class="section-heading">
-          <h2 id="work-title">Selected work</h2>
+          <h2 id="work-title">Projects</h2>
           <nav class="work-jumps" aria-label="Browse selected work">
             <a href="#build-work">Live sites</a>
             <a href="#design-work">UI/UX</a>
@@ -736,79 +820,7 @@
             </article>
           </div>
           <a class="text-link linkedin-link" href="https://www.linkedin.com/in/abdullah-al-mubin-akib/">View LinkedIn profile</a>
-          <section class="expertise" id="tools" aria-labelledby="tools-title">
-            <h3 id="tools-title">Tools &amp; expertise</h3>
-            <div class="tool-viewport" tabindex="0" role="region" aria-label="Design and development tools">
-              <ul class="tool-list">
-                <li><svg role="img" aria-label="Figma and FigJam" width="32" height="32"><use href="./assets/tool-logos.svg#figma"></use></svg></li>
-                <li><svg role="img" aria-label="TypeScript" width="32" height="32"><use href="./assets/tool-logos.svg#typescript"></use></svg></li>
-                <li><svg role="img" aria-label="React" width="32" height="32"><use href="./assets/tool-logos.svg#react"></use></svg></li>
-                <li><svg role="img" aria-label="Next.js" width="32" height="32"><use href="./assets/tool-logos.svg#nextjs"></use></svg></li>
-                <li><svg role="img" aria-label="Node.js" width="32" height="32"><use href="./assets/tool-logos.svg#nodejs"></use></svg></li>
-                <li><svg role="img" aria-label="Tailwind CSS" width="32" height="32"><use href="./assets/tool-logos.svg#tailwind"></use></svg></li>
-                <li><svg role="img" aria-label="Sanity" width="32" height="32"><use href="./assets/tool-logos.svg#sanity"></use></svg></li>
-                <li><svg role="img" aria-label="Supabase" width="32" height="32"><use href="./assets/tool-logos.svg#supabase"></use></svg></li>
-                <li><svg role="img" aria-label="PostgreSQL" width="32" height="32"><use href="./assets/tool-logos.svg#postgresql"></use></svg></li>
-              </ul>
-            </div>
-            <div class="tool-viewport" tabindex="0" role="region" aria-label="AI, automation and delivery tools">
-              <ul class="tool-list">
-                <li><svg role="img" aria-label="OpenAI API" width="32" height="32"><use href="./assets/tool-logos.svg#openai"></use></svg></li>
-                <li><svg role="img" aria-label="Claude API" width="32" height="32"><use href="./assets/tool-logos.svg#anthropic"></use></svg></li>
-                <li><svg role="img" aria-label="Claude Code" width="32" height="32"><use href="./assets/tool-logos.svg#claude-code"></use></svg></li>
-                <li><svg role="img" aria-label="Codex" width="32" height="32"><use href="./assets/tool-logos.svg#codex"></use></svg></li>
-                <li><svg role="img" aria-label="n8n" width="32" height="32"><use href="./assets/tool-logos.svg#n8n"></use></svg></li>
-                <li><svg role="img" aria-label="Notion" width="32" height="32"><use href="./assets/tool-logos.svg#notion"></use></svg></li>
-                <li><svg role="img" aria-label="GitHub" width="32" height="32"><use href="./assets/tool-logos.svg#github"></use></svg></li>
-                <li><svg role="img" aria-label="Docker" width="32" height="32"><use href="./assets/tool-logos.svg#docker"></use></svg></li>
-                <li><svg role="img" aria-label="Vercel" width="32" height="32"><use href="./assets/tool-logos.svg#vercel"></use></svg></li>
-              </ul>
-            </div>
-          </section>
-        </div>
-      </section>
-      <section class="testimonials container" id="recommendations" aria-labelledby="recommendations-title">
-        <div class="section-heading">
-          <h2 id="recommendations-title">Recommendations</h2>
-          <a class="text-link linkedin-link" href="https://www.linkedin.com/in/abdullah-al-mubin-akib/details/recommendations/">Read on LinkedIn</a>
-        </div>
-        <div class="testimonial-grid">
-          <figure class="testimonial">
-            <blockquote cite="https://www.linkedin.com/in/abdullah-al-mubin-akib/details/recommendations/">
-              <p>“He brings a thoughtful eye to user experience and interface design, turning ideas into clear, polished outcomes.”</p>
-            </blockquote>
-            <figcaption>
-              <strong>Razib Shahrier</strong>
-              <span>Project Leader and COO</span>
-            </figcaption>
-          </figure>
-          <figure class="testimonial">
-            <blockquote cite="https://www.linkedin.com/in/abdullah-al-mubin-akib/details/recommendations/">
-              <p>“He brings strong versatility across different tools and frameworks, and he is always willing to jump into new tech stacks whenever a project calls for it.”</p>
-            </blockquote>
-            <figcaption>
-              <strong>Md. Hisham</strong>
-              <span>Project Manager, Automation &amp; Operations</span>
-            </figcaption>
-          </figure>
-          <figure class="testimonial">
-            <blockquote cite="https://www.linkedin.com/in/abdullah-al-mubin-akib/details/recommendations/">
-              <p>“Mubin brought fresh ideas, a solid grasp of user-centred design, and a keen attention to detail to every project. His designs were visually compelling, user-friendly, and always well-researched.”</p>
-            </blockquote>
-            <figcaption>
-              <strong>Md. Elius Hossen</strong>
-              <span>Software Engineer at Lexxify Inc</span>
-            </figcaption>
-          </figure>
-          <figure class="testimonial">
-            <blockquote cite="https://www.linkedin.com/in/abdullah-al-mubin-akib/details/recommendations/">
-              <p>“With expertise in both design and web development, he consistently contributes value and can lead teams to success.”</p>
-            </blockquote>
-            <figcaption>
-              <strong>Md Fahim Hossain</strong>
-              <span>Founder of Green Lead</span>
-            </figcaption>
-          </figure>
+
         </div>
       </section>
       <section
@@ -897,5 +909,6 @@
     </dialog>
     <script src="./script.js" defer></script>
     <script src="./showcase.js" defer></script>
+    <script src="./framer-layout.js" defer></script>
   </body>
 </html>
