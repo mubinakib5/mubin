@@ -688,3 +688,98 @@ h2 {
   .design-card:hover, .wordmark:hover .mark, .project:hover .project-visual img,
   .design-visual:hover img { transform: none; }
 }
+
+.expertise {
+  padding-block: clamp(48px, 7vw, 86px);
+}
+.tool-display {
+  position: relative;
+  margin-top: 18px;
+}
+.tool-toggle {
+  accent-color: var(--teal);
+  margin: 0;
+  vertical-align: middle;
+}
+.tool-toggle-label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 6px 12px;
+  font-size: .88rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.tool-lanes {
+  display: grid;
+  gap: 18px;
+  margin-top: 6px;
+}
+.tool-lane {
+  min-width: 0;
+  padding: 16px 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--white);
+}
+.tool-lane h3 {
+  margin: 0 16px 12px;
+  font-size: 1rem;
+}
+.tool-viewport {
+  overflow: hidden;
+  container-type: inline-size;
+}
+.tool-track {
+  display: flex;
+  width: max-content;
+  animation: tool-scroll 32s linear infinite;
+}
+.tool-lane:nth-child(2) .tool-track {
+  animation-direction: reverse;
+  animation-duration: 37s;
+}
+.tool-list {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-around;
+  gap: 8px;
+  min-width: 100cqw;
+  margin: 0;
+  padding: 0 8px;
+  list-style: none;
+}
+.tool-list li {
+  padding: 8px 13px;
+  border-radius: 999px;
+  background: var(--aqua);
+  color: var(--ink);
+  font-size: .9rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+@keyframes tool-scroll {
+  to { transform: translateX(-50%); }
+}
+.tool-lane:hover .tool-track {
+  animation-play-state: paused;
+}
+.tool-toggle:checked ~ .tool-lanes .tool-track {
+  width: 100%;
+  animation: none;
+}
+.tool-toggle:checked ~ .tool-lanes .tool-list {
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  padding-inline: 16px;
+}
+.tool-toggle:checked ~ .tool-lanes .tool-repeat {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tool-toggle, .tool-toggle-label, .tool-repeat { display: none; }
+  .tool-track { width: 100%; }
+  .tool-list { width: 100%; flex-wrap: wrap; justify-content: flex-start; padding-inline: 16px; }
+}
