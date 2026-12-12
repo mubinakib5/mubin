@@ -173,7 +173,7 @@ const setupContactForm = () => {
       form.reset();
     } catch (error) {
       setStatus(
-        "Could not send right now. Please try again or email me directly.",
+        "Could not send right now. Please try again or reach out through one of my profiles below.",
         "is-error"
       );
     } finally {

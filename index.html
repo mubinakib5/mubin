@@ -65,7 +65,6 @@
         "description": "Selected full-stack applications, product design, and professional experience from Abdullah Al Mubin.",
         "url": "https://amubin.vercel.app/",
 
-
         "image": "https://amubin.vercel.app/assets/profile-hero.jpg",
         "alumniOf": {
           "@type": "CollegeOrUniversity",
@@ -713,7 +712,67 @@
             For full-stack development, UI/UX design, or a role that brings both
             together.
           </p>
-          
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <label class="honeypot" aria-hidden="true">
+            <span>Leave this empty</span>
+            <input
+              type="text"
+              name="company"
+              tabindex="-1"
+              autocomplete="off"
+            />
+          </label>
+          <label>
+            <span>Your Name</span>
+            <input
+              type="text"
+              name="name"
+              placeholder="Your name"
+              autocomplete="name"
+              minlength="2"
+              maxlength="80"
+              required
+            />
+          </label>
+          <label>
+            <span>Your Email</span>
+            <input
+              type="email"
+              name="email"
+              placeholder="your@email.com"
+              autocomplete="email"
+              maxlength="120"
+              required
+            />
+          </label>
+          <label class="full">
+            <span>Your Message</span>
+            <textarea
+              name="message"
+              rows="4"
+              placeholder="Tell me about your project, role, or idea."
+              minlength="20"
+              maxlength="1200"
+              required
+            ></textarea>
+          </label>
+          <button class="button primary" type="submit">Send message</button>
+          <p
+            class="form-status"
+            id="form-status"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+      </section>
+    </main>
+    <footer class="container footer">
+      <span>Abdullah Al Mubin</span>
+      <nav aria-label="Social profiles">
+        <a href="https://github.com/mubinakib5">GitHub</a
+        ><a href="https://www.behance.net/mubinakib">Behance</a
+        ><a href="https://dribbble.com/mubin_akib">Dribbble</a>
       </nav>
     </footer>
     <script src="./script.js" defer></script>
