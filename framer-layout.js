@@ -1,8 +1,8 @@
-const menuToggle = document.querySelector(".framer-menu");
 const navLinks = [...document.querySelectorAll(".framer-nav a")];
 const hero = document.querySelector(".framer-hero");
 const shapes = document.querySelector(".framer-shapes");
 const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
+const notes = [...document.querySelectorAll(".framer-notes p")];
 const stack = document.querySelector(".stack-marquee");
 const galleryMedia = document.querySelectorAll("#featured-work .bento-media, #build-work .bento-media, #design-work .bento-media");
 const visibleMedia = new Set();
@@ -29,6 +29,16 @@ function updateFramerLayout() {
   if (!motionPreference.matches) {
     shapes.style.setProperty("--framer-depth", `${Math.min(500, scrollY) * 0.12}px`);
   }
+  notes.slice(0, -1).forEach((note, index) => {
+    if (motionPreference.matches) {
+      note.style.removeProperty("--note-scale");
+      return;
+    }
+    const gap = notes[index + 1].getBoundingClientRect().top - note.getBoundingClientRect().top;
+    const progress = 1 - Math.min(1, Math.max(0, gap / 260));
+    const eased = progress * progress * (3 - 2 * progress);
+    note.style.setProperty("--note-scale", (1 - eased * 0.075).toFixed(3));
+  });
   let current = navLinks[0];
   for (const link of navLinks) {
     if (document.querySelector(link.hash).getBoundingClientRect().top <= 140) {
@@ -45,35 +55,6 @@ function scheduleFramerLayout() {
   if (!scrollUpdate) scrollUpdate = requestAnimationFrame(updateFramerLayout);
 }
 
-const mobileNav = matchMedia("(max-width: 700px)");
-const nav = document.querySelector("#site-navigation");
-const header = document.querySelector(".framer-header");
-function setMenuOpen(open) {
-  menuToggle.setAttribute("aria-expanded", String(open));
-  menuToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-  nav.inert = mobileNav.matches && !open;
-}
-function menuIsOpen() {
-  return menuToggle.getAttribute("aria-expanded") === "true";
-}
-menuToggle.hidden = false;
-setMenuOpen(false);
-mobileNav.addEventListener("change", () => setMenuOpen(false));
-menuToggle.addEventListener("click", () => setMenuOpen(!menuIsOpen()));
-navLinks.forEach((link) => link.addEventListener("click", (event) => {
-  if (!mobileNav.matches) return;
-  if (event.detail === 0) menuToggle.focus();
-  setMenuOpen(false);
-}));
-document.addEventListener("pointerdown", (event) => {
-  if (menuIsOpen() && !header.contains(event.target)) setMenuOpen(false);
-});
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && menuIsOpen()) {
-    setMenuOpen(false);
-    menuToggle.focus();
-  }
-});
 addEventListener("scroll", scheduleFramerLayout, { passive: true });
 addEventListener("resize", scheduleFramerLayout);
 motionPreference.addEventListener("change", scheduleFramerLayout);
@@ -96,7 +77,7 @@ if ("IntersectionObserver" in window) {
       observer.unobserve(target);
     }
   }, {rootMargin: "0px 0px -24px", threshold: 0.08});
-  document.querySelectorAll(".framer-notes p, .section-heading, .bento-section > h3, .bento-card, .testimonial-grid, .campaign-header, .experience-row, .contact-intro, .contact-form").forEach((item) => entranceObserver.observe(item));
+  document.querySelectorAll(".section-heading, .bento-section > h3, .bento-card, .testimonial-grid, .campaign-header, .experience-row, .contact-intro, .contact-form").forEach((item) => entranceObserver.observe(item));
 
   const galleryObserver = new IntersectionObserver((entries) => {
     for (const {target, isIntersecting} of entries) {
