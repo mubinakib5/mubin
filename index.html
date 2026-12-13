@@ -46,8 +46,8 @@
       content="https://amubin.vercel.app/assets/profile-hero.jpg"
     />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <link rel="stylesheet" href="./styles.css" />
-    <link rel="stylesheet" href="./framer-layout.css" />
+    <link rel="stylesheet" href="./styles.css?v=project-gallery-1" />
+    <link rel="stylesheet" href="./framer-layout.css?v=project-gallery-1" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -257,12 +257,13 @@
       <section class="work container" id="work" aria-labelledby="work-title">
         <div class="section-heading">
           <h2 id="work-title">Projects</h2>
-          <nav class="work-jumps" aria-label="Browse selected work">
-            <a href="#build-work">Live sites</a>
-            <a href="#design-work">UI/UX</a>
-            <a href="#visual-work">Brand &amp; motion</a>
-          </nav>
         </div>
+        <nav class="work-jumps" aria-label="Browse projects">
+          <a href="#featured-work">Featured</a>
+          <a href="#build-work">Live websites</a>
+          <a href="#design-work">Interface design</a>
+          <a href="#visual-work">Brand &amp; motion</a>
+        </nav>
         <section class="bento-section" id="featured-work" aria-labelledby="featured-work-title">
           <h3 id="featured-work-title">Featured projects</h3>
           <div class="bento-grid">
@@ -530,10 +531,13 @@
             </article>
           </div>
         </section>
-        <nav class="portfolio-profiles" aria-label="More design projects">
-          <a href="https://www.behance.net/mubinakib">Behance</a>
-          <a href="https://dribbble.com/mubin_akib">Dribbble</a>
-        </nav>
+        <div class="portfolio-archive">
+          <p>More design work</p>
+          <nav class="portfolio-profiles" aria-label="More design work">
+            <a href="https://www.behance.net/mubinakib">Behance <span aria-hidden="true"></span></a>
+            <a href="https://dribbble.com/mubin_akib">Dribbble <span aria-hidden="true"></span></a>
+          </nav>
+        </div>
       </section>
       <section
         class="experience"
@@ -686,6 +690,6 @@
       </nav>
     </footer>
     <script src="./script.js" defer></script>
-    <script src="./framer-layout.js" defer></script>
+    <script src="./framer-layout.js?v=project-gallery-1" defer></script>
   </body>
 </html>
