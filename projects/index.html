@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Case study | Abdullah Al Mubin</title>
+    <link rel="icon" href="../favicon.svg" />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../framer-layout.css" />
+  </head>
+  <body class="framer-layout">
+    <main class="case-page container">
+      <nav aria-label="Case study navigation"><a class="text-link" href="../#work">All projects</a><a class="text-link" href="../#contact">Contact</a></nav>
+      <article id="case-content" hidden>
+        <header>
+          <p class="eyebrow" id="case-role"></p>
+          <h1 id="case-title"></h1>
+          <ul class="tags" id="case-tools" aria-label="Tools"></ul>
+        </header>
+        <figure class="case-visual"><img id="case-image" alt="" /></figure>
+        <section class="case-summary" aria-labelledby="case-summary-title">
+          <h2 id="case-summary-title">Project overview</h2>
+          <div id="case-summary"></div>
+          <div class="bento-actions" id="case-links"></div>
+        </section>
+      </article>
+      <p id="case-fallback">Choose a project from <a class="text-link" href="../#work">the portfolio</a>.</p>
+    </main>
+    <script type="application/json" id="case-data">
+{
+  "forgenest": {
+    "title": "ForgeNest",
+    "role": "Camel Tech · Web development",
+    "summary": [
+      "I built ForgeNest’s public website while working at Camel Tech. It introduces the manufacturing platform and gives visitors routes into its systems, software, industries, and news.",
+      "Next.js App Router gives those topics dedicated, linkable pages. React components suit the interactive platform tabs and configuration views, where visitors can compare details without leaving the page."
+    ],
+    "image": "assets/work/forgenest.webp",
+    "alt": "ForgeNest live website",
+    "tags": [
+      "Next.js",
+      "React",
+      "App Router"
+    ],
+    "links": [
+      {
+        "url": "https://www.forgenestinc.com/",
+        "label": "Open live site"
+      }
+    ]
+  },
+  "cakes-concealed": {
+    "title": "Cakes Concealed",
+    "role": "Shopify storefront · Figma design",
+    "summary": [
+      "I designed the Shopify storefront in Figma, working on the visual hierarchy and how shoppers move from browsing the catalog to viewing products.",
+      "The image is from the live storefront’s product catalog."
+    ],
+    "image": "assets/work/cakes-concealed.webp",
+    "alt": "Product photograph from the Cakes Concealed storefront",
+    "tags": [
+      "Figma",
+      "Shopify"
+    ],
+    "links": [
+      {
+        "url": "https://cakesconcealed.com/",
+        "label": "Open live site"
+      }
+    ]
+  },
+  "autobizz-shopify": {
+    "title": "AutoBizz Shopify Development",
+    "role": "AutoBizz · End-to-end design and development",
+    "summary": [
+      "I designed the Shopify development service page in Figma and built it in Next.js, carrying the layout and component decisions from the design into the live page.",
+      "The page organizes service details and enquiry actions into a single route within the AutoBizz website."
+    ],
+    "image": "assets/work/autobizz-shopify.webp",
+    "alt": "AutoBizz Shopify Development live page",
+    "tags": [
+      "Figma",
+      "Next.js"
+    ],
+    "links": [
+      {
+        "url": "https://www.autobizz.net/services/shopify-development",
+        "label": "Open live site"
+      }
+    ]
+  },
+  "camel": {
+    "title": "Camel Tech",
+    "role": "Camel Tech · Software Engineer",
+    "summary": [
+      "I helped rebuild the agency’s WordPress site as a custom Next.js application using Lovable and Claude Code.",
+      "The rebuild gave services and case studies their own responsive page layouts. I worked on making the pages easier to scan by giving each a clear heading, consistent navigation, and a direct path to related work or an inquiry."
+    ],
+    "image": "assets/work/camel.webp",
+    "alt": "Camel Tech website preview",
+    "tags": [
+      "Next.js",
+      "Lovable",
+      "Claude Code"
+    ],
+    "links": [
+      {
+        "url": "https://camelai.tech/",
+        "label": "Open live site"
+      }
+    ]
+  },
+  "ecmarket": {
+    "title": "ECMarket Solutions",
+    "role": "AutoBizz · End-to-end project lead",
+    "summary": [
+      "I led this project from the first Figma designs through full-stack development in Next.js.",
+      "I turned product requirements into interface flows, designed the screens and reusable components in Figma, then carried those decisions through implementation. I also worked on the firewall setup as part of delivery."
+    ],
+    "image": "assets/work/ecmarket.webp",
+    "alt": "ECMarket Solutions website preview",
+    "tags": [
+      "Figma",
+      "Next.js",
+      "Firewall"
+    ],
+    "links": [
+      {
+        "url": "https://www.ecmarketsolutions.com/",
+        "label": "Open live site"
+      }
+    ]
+  },
+  "huurbaken": {
+    "title": "Huurbaken",
+    "role": "Freelance · Property acquisition",
+    "summary": [
+      "A bilingual website that helps owners of rented properties understand the sale process and get in touch.",
+      "The Dutch and English experiences follow the same structure. The landing page explains who Huurbaken buys from and how the process works before asking owners for their details. On mobile, the content and inquiry form follow a single-column reading order."
+    ],
+    "image": "assets/work/huurbaken.webp",
+    "alt": "Huurbaken website preview",
+    "tags": [
+      "Vite",
+      "Sanity",
+      "Supabase",
+      "Codex"
+    ],
+    "links": [
+      {
+        "url": "https://huurbaken-pink.vercel.app/",
+        "label": "Open live site"
+      }
+    ]
+  },
+  "changemakers": {
+    "title": "Discussion With The Changemakers",
+    "role": "Freelance · Event platform",
+    "summary": [
+      "A responsive platform for a community-led event, built around storytelling and participation.",
+      "I used a clear navigation path for the timeline, participation, sponsors, and team. The hero gives visitors a quick sense of the event and shows the registration state up front. Reusable content blocks keep longer event information readable on smaller screens."
+    ],
+    "image": "assets/work/changemakers.webp",
+    "alt": "Discussion With The Changemakers website preview",
+    "tags": [
+      "Next.js",
+      "Sanity",
+      "Supabase",
+      "Codex"
+    ],
+    "links": [
+      {
+        "url": "https://www.discussionwiththechangemakers.xyz/",
+        "label": "Open live site"
+      }
+    ]
+  },
+  "lumere": {
+    "title": "Lumere Product Design",
+    "role": "E-commerce design",
+    "summary": [
+      "A product page study with information architecture, mid-fidelity wireframes, a component library, and a desktop prototype."
+    ],
+    "image": "assets/work/lumere.webp",
+    "alt": "Lumere Product Details Page Figma preview",
+    "tags": [
+      "Figma"
+    ],
+    "links": [
+      {
+        "url": "https://www.figma.com/design/P1VRCC09lQnC3r0PpuYw6Z/Lumere-Product-Details-Page-Design?node-id=2-4",
+        "label": "View on Figma"
+      },
+      {
+        "url": "https://www.behance.net/gallery/230179135/Lumere-Product-Details-Page",
+        "label": "View on Behance"
+      }
+    ]
+  },
+  "bazarpay": {
+    "title": "Bazarpay Wholesaler",
+    "role": "Fintech UX case study",
+    "summary": [
+      "Mapped wholesaler workflows, identified usability problems, and worked through wireframes to an interactive prototype."
+    ],
+    "image": "assets/work/bazarpay.webp",
+    "alt": "Bazarpay Wholesaler Figma preview",
+    "tags": [
+      "Figma"
+    ],
+    "links": [
+      {
+        "url": "https://www.figma.com/design/XKzc3PeKTvdfAVttRp4dzV/Bazarpay-Wholesaler",
+        "label": "View on Figma"
+      },
+      {
+        "url": "https://www.behance.net/gallery/201439443/Bazarpay-Wholesaler-UX-Case-Study",
+        "label": "View on Behance"
+      }
+    ]
+  },
+  "polio": {
+    "title": "Polio CRM",
+    "role": "SaaS landing page",
+    "summary": [
+      "Designed a responsive landing page that introduces the CRM and uses a clear reading order to guide visitors toward the primary action."
+    ],
+    "image": "assets/work/polio.webp",
+    "alt": "Polio CRM Figma preview",
+    "tags": [
+      "Figma"
+    ],
+    "links": [
+      {
+        "url": "https://www.figma.com/design/QEiNVAE2y6SENErNQfbW0X/Polio-CRM?node-id=109-10",
+        "label": "View on Figma"
+      }
+    ]
+  },
+  "modular": {
+    "title": "Modular Design System",
+    "role": "Design system",
+    "summary": [
+      "A Figma library of colors, typography, grids, and reusable components covering forms, navigation, tables, and feedback states."
+    ],
+    "image": "assets/work/modular.webp",
+    "alt": "Modular Design System Figma preview",
+    "tags": [
+      "Figma"
+    ],
+    "links": [
+      {
+        "url": "https://www.figma.com/design/D6G1fsDICi1MUVACIfrajO/Modular-Design-System",
+        "label": "View on Figma"
+      },
+      {
+        "url": "https://www.behance.net/gallery/227216457/Modular-Design-System",
+        "label": "View on Behance"
+      },
+      {
+        "url": "https://dribbble.com/shots/26079093-Modular-Design-System",
+        "label": "View on Dribbble"
+      }
+    ]
+  },
+  "templates": {
+    "title": "Modern Landing Page Templates",
+    "role": "Templates & references",
+    "summary": [
+      "A showcase of landing-page layouts and a separate reference board for studying page composition."
+    ],
+    "image": "assets/work/templates.webp",
+    "alt": "Modern Landing Page Templates Figma preview",
+    "tags": [
+      "Figma"
+    ],
+    "links": [
+      {
+        "url": "https://www.figma.com/design/rKg7rZNc5n8OXnIb14rJab/Modern-Landing-Page-Templates?node-id=3214-32",
+        "label": "View on Figma"
+      }
+    ]
+  },
+  "saas": {
+    "title": "SaaS Landing Pages",
+    "role": "Curated reference library",
+    "summary": [
+      "A collection of SaaS landing pages for comparing positioning, hero sections, and how different products introduce their features."
+    ],
+    "image": "assets/work/saas.webp",
+    "alt": "SaaS Landing Pages Figma preview",
+    "tags": [
+      "Figma"
+    ],
+    "links": [
+      {
+        "url": "https://www.figma.com/design/Kny8aIV4wefs7w8Whwn2oh/SaaS-Landing-Pages?node-id=0-1",
+        "label": "View on Figma"
+      }
+    ]
+  },
+  "dark-mode": {
+    "title": "Dark Mode Toggle Product Landing Page",
+    "role": "Dribbble · 2.7k views",
+    "summary": [
+      "A product landing-page study that makes the switch between light and dark modes part of the interface."
+    ],
+    "image": "assets/work/dark-mode.webp",
+    "alt": "Dark Mode Toggle Product Landing Page preview",
+    "tags": [],
+    "links": [
+      {
+        "url": "https://dribbble.com/shots/26464268-Dark-Mode-Toggle-Product-Landing-Page",
+        "label": "View on Dribbble"
+      }
+    ]
+  },
+  "onboarding": {
+    "title": "Duolingo Onboarding",
+    "role": "Dribbble · 1.9k views",
+    "summary": [
+      "An independent concept that explores step-by-step onboarding and clear progress cues."
+    ],
+    "image": "assets/work/onboarding.webp",
+    "alt": "Duolingo Onboarding preview",
+    "tags": [],
+    "links": [
+      {
+        "url": "https://dribbble.com/shots/26485798-Duolingo-Onboarding-Conceptual",
+        "label": "View on Dribbble"
+      }
+    ]
+  },
+  "file-dashboard": {
+    "title": "File Management Dashboard",
+    "role": "Dribbble · 1k views",
+    "summary": [
+      "A dashboard study centered on organizing and finding files."
+    ],
+    "image": "assets/work/file-dashboard.webp",
+    "alt": "File Management Dashboard preview",
+    "tags": [],
+    "links": [
+      {
+        "url": "https://dribbble.com/shots/26049159-File-Management-Dashboard-UI-Design",
+        "label": "View on Dribbble"
+      }
+    ]
+  },
+  "logofolio": {
+    "title": "Logofolio",
+    "role": "Brand identity",
+    "summary": [
+      "A selection of identity marks presented together to compare silhouette, spacing, and legibility across different visual directions."
+    ],
+    "image": "assets/work/logofolio.webp",
+    "alt": "Logofolio artwork",
+    "tags": [],
+    "links": [
+      {
+        "url": "https://dribbble.com/shots/24801137-Logofolio",
+        "label": "View on Dribbble"
+      }
+    ]
+  },
+  "poster": {
+    "title": "Poster Design",
+    "role": "Graphic design",
+    "summary": [
+      "A poster design study focused on typography, contrast, and the order in which the eye reads the composition."
+    ],
+    "image": "assets/work/poster.webp",
+    "alt": "Poster Design artwork",
+    "tags": [],
+    "links": [
+      {
+        "url": "https://dribbble.com/shots/24336410-Poster-Design",
+        "label": "View on Dribbble"
+      }
+    ]
+  },
+  "motion": {
+    "title": "Sign Up Page Motion UI",
+    "role": "Motion design",
+    "summary": [
+      "A sign-up interface motion study that explores how transitions can connect form states and preserve context."
+    ],
+    "image": "assets/work/motion.webp",
+    "alt": "Sign Up Page Motion UI artwork",
+    "tags": [],
+    "links": [
+      {
+        "url": "https://dribbble.com/shots/26487534-Sign-Up-Page-Motion-UI",
+        "label": "View on Dribbble"
+      }
+    ]
+  }
+}
+    </script>
+    <script src="./case.js" defer></script>
+  </body>
+</html>
