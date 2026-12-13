@@ -4,10 +4,37 @@ const shapes = document.querySelector(".framer-shapes");
 const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
 const notes = [...document.querySelectorAll(".framer-notes p")];
 const stack = document.querySelector(".stack-marquee");
+const galleryLinks = [...document.querySelectorAll(".work-jumps a")];
+const gallerySections = galleryLinks.map((link) => document.querySelector(link.hash));
+const galleryMedia = document.querySelectorAll("#featured-work .bento-media, #build-work .bento-media, #design-work .bento-media");
+const visibleMedia = new Set();
 let scrollUpdate = 0;
+
+function updateGallery() {
+  const activationLine = innerWidth <= 620 ? 100 : 150;
+  const activeIndex = gallerySections.findLastIndex((section) => section.getBoundingClientRect().top <= activationLine);
+  galleryLinks.forEach((link, index) => {
+    if (index === activeIndex) link.setAttribute("aria-current", "location");
+    else link.removeAttribute("aria-current");
+  });
+
+  if (motionPreference.matches) return;
+
+  const viewportHeight = document.documentElement.clientHeight;
+  const offsets = [...visibleMedia].map((media) => {
+    const bounds = media.getBoundingClientRect();
+    const progress = (bounds.top + bounds.height / 2) / viewportHeight - 0.5;
+    const limit = Math.min(bounds.height * 0.025, 13);
+    return Math.max(-limit, Math.min(limit, progress * limit * 2));
+  });
+  [...visibleMedia].forEach((media, index) => {
+    media.style.setProperty("--gallery-depth", `${offsets[index].toFixed(2)}px`);
+  });
+}
 
 function updateFramerLayout() {
   scrollUpdate = 0;
+  updateGallery();
   if (!motionPreference.matches) {
     shapes.style.setProperty("--framer-depth", `${Math.min(500, scrollY) * 0.12}px`);
   }
@@ -57,6 +84,18 @@ if ("IntersectionObserver" in window) {
   new IntersectionObserver(([entry]) => {
     stack.classList.toggle("is-visible", entry.isIntersecting);
   }).observe(stack);
+
+  const galleryObserver = new IntersectionObserver((entries) => {
+    for (const {target, isIntersecting} of entries) {
+      if (isIntersecting) visibleMedia.add(target);
+      else visibleMedia.delete(target);
+      target.classList.toggle("has-depth", isIntersecting);
+    }
+    scheduleFramerLayout();
+  }, {rootMargin: "120px 0px"});
+  galleryMedia.forEach((media) => {
+    if (!media.closest("#cakes-concealed")) galleryObserver.observe(media);
+  });
 } else {
   stack.classList.add("is-visible");
 }
