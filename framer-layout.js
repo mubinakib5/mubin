@@ -98,9 +98,7 @@ if ("IntersectionObserver" in window) {
     }
     scheduleFramerLayout();
   }, {rootMargin: "120px 0px"});
-  galleryMedia.forEach((media) => {
-    if (!media.closest("#cakes-concealed")) galleryObserver.observe(media);
-  });
+  galleryMedia.forEach((media) => galleryObserver.observe(media));
 } else {
   hero.classList.add("is-visible");
   stack.classList.add("is-visible");

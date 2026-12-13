@@ -432,7 +432,6 @@
 #featured-work .bento-media, #build-work .bento-media {
   background: radial-gradient(ellipse at 30% 15%, #fff, #d6edf0);
 }
-#cakes-concealed .bento-media img { object-fit: cover; object-position: center 58%; }
 #visual-work .bento-media { background: var(--surface); }
 .bento-media.has-depth { --gallery-zoom: 1.018; }
 .bento-meta {
