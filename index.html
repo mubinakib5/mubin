@@ -50,8 +50,8 @@
       content="https://amubin.vercel.app/assets/profile-hero.jpg"
     />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <link rel="stylesheet" href="./styles.css?v=workforce-campaigns-3" />
-    <link rel="stylesheet" href="./framer-layout.css?v=workforce-campaigns-3" />
+    <link rel="stylesheet" href="./styles.css?v=teal-motion-4" />
+    <link rel="stylesheet" href="./framer-layout.css?v=teal-motion-4" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -126,12 +126,12 @@
           <p>I care about clear navigation, accessible interfaces, and reusable components that hold up as products grow.</p>
         </div>
       </section>
-      <section class="testimonials container" id="recommendations" aria-labelledby="recommendations-title">
+      <section class="testimonials container" id="recommendations" aria-labelledby="recommendations-title" data-carousel>
         <div class="section-heading">
-          <h2 id="recommendations-title">Kind words from clients</h2>
+          <h2 id="recommendations-title">Kind Words from Peers/Clients</h2>
           <a class="text-link linkedin-link" href="https://www.linkedin.com/in/abdullah-al-mubin-akib/details/recommendations/">Read on LinkedIn</a>
         </div>
-        <div class="testimonial-grid">
+        <div class="testimonial-grid" id="recommendation-slides" tabindex="0" role="group" aria-label="LinkedIn recommendations" data-carousel-track>
           <figure class="testimonial">
             <blockquote cite="https://www.linkedin.com/in/abdullah-al-mubin-akib/details/recommendations/">
               <p>“He brings a thoughtful eye to user experience and interface design, turning ideas into clear, polished outcomes.”</p>
@@ -168,6 +168,11 @@
               <span>Founder of Green Lead</span>
             </figcaption>
           </figure>
+        </div>
+        <div class="carousel-controls testimonial-controls" data-carousel-controls hidden>
+          <button type="button" data-slide-step="-1" aria-controls="recommendation-slides" aria-label="Previous recommendation"><span aria-hidden="true">‹</span></button>
+          <span class="carousel-count" role="status">1 / 4</span>
+          <button type="button" data-slide-step="1" aria-controls="recommendation-slides" aria-label="Next recommendation"><span aria-hidden="true">›</span></button>
         </div>
       </section>
       <section class="framer-section container" id="tools" aria-labelledby="tools-title">
@@ -270,29 +275,16 @@
         <section class="bento-section" id="featured-work" aria-labelledby="featured-work-title">
           <h3 id="featured-work-title">Featured projects</h3>
           <div class="bento-grid">
-            <article class="bento-card" id="forgenest">
-              <a class="bento-media" href="./projects/?project=forgenest" aria-label="View case study for ForgeNest">
-                <img src="assets/work/forgenest.webp" alt="ForgeNest live website" width="1120" height="739" loading="lazy" />
+            <article class="bento-card" id="camel">
+              <a class="bento-media" href="./projects/?project=camel" aria-label="View case study for Camel Tech">
+                <img src="assets/work/camel.webp" alt="Camel Tech website preview" width="1440" height="920" loading="lazy" />
               </a>
               <div class="bento-meta">
-                <h4>ForgeNest</h4>
-                <ul class="tags" aria-label="Tools"><li>Next.js</li><li>React</li><li>App Router</li></ul>
+                <h4>Camel Tech</h4>
+                <ul class="tags" aria-label="Tools"><li>Next.js</li><li>Lovable</li><li>Claude Code</li></ul>
                 <div class="bento-actions">
-                  <a class="bento-live" href="https://www.forgenestinc.com/">Open live site</a>
-                  <a class="bento-details" href="./projects/?project=forgenest" aria-label="Read ForgeNest case study">Case study <span aria-hidden="true"></span></a>
-                </div>
-              </div>
-            </article>
-            <article class="bento-card" id="cakes-concealed">
-              <a class="bento-media" href="./projects/?project=cakes-concealed" aria-label="View case study for Cakes Concealed">
-                <img src="assets/work/cakes-concealed.webp" alt="Product photograph from the Cakes Concealed storefront" width="900" height="900" loading="lazy" />
-              </a>
-              <div class="bento-meta">
-                <h4>Cakes Concealed</h4>
-                <ul class="tags" aria-label="Tools"><li>Figma</li><li>Shopify</li></ul>
-                <div class="bento-actions">
-                  <a class="bento-live" href="https://cakesconcealed.com/">Open live site</a>
-                  <a class="bento-details" href="./projects/?project=cakes-concealed" aria-label="Read Cakes Concealed case study">Case study <span aria-hidden="true"></span></a>
+                  <a class="bento-live" href="https://camelai.tech/">Open live site</a>
+                  <a class="bento-details" href="./projects/?project=camel" aria-label="Read Camel Tech case study">Case study <span aria-hidden="true"></span></a>
                 </div>
               </div>
             </article>
@@ -309,21 +301,34 @@
                 </div>
               </div>
             </article>
+            <article class="bento-card" id="cakes-concealed">
+              <a class="bento-media" href="./projects/?project=cakes-concealed" aria-label="View case study for Cakes Concealed">
+                <img src="assets/work/cakes-concealed-lifestyle.webp" alt="Cakes Concealed leather sling bag styled with a cream blazer" width="1150" height="1150" loading="lazy" />
+              </a>
+              <div class="bento-meta">
+                <h4>Cakes Concealed</h4>
+                <ul class="tags" aria-label="Tools"><li>Figma</li><li>Shopify</li></ul>
+                <div class="bento-actions">
+                  <a class="bento-live" href="https://cakesconcealed.com/">Open live site</a>
+                  <a class="bento-details" href="./projects/?project=cakes-concealed" aria-label="Read Cakes Concealed case study">Case study <span aria-hidden="true"></span></a>
+                </div>
+              </div>
+            </article>
           </div>
         </section>
         <section class="bento-section" id="build-work" aria-labelledby="build-work-title">
           <h3 id="build-work-title">Live websites</h3>
           <div class="bento-grid">
-            <article class="bento-card" id="camel">
-              <a class="bento-media" href="./projects/?project=camel" aria-label="View case study for Camel Tech">
-                <img src="assets/work/camel.webp" alt="Camel Tech website preview" width="1440" height="920" loading="lazy" />
+            <article class="bento-card" id="forgenest">
+              <a class="bento-media" href="./projects/?project=forgenest" aria-label="View case study for ForgeNest">
+                <img src="assets/work/forgenest.webp" alt="ForgeNest live website" width="1120" height="739" loading="lazy" />
               </a>
               <div class="bento-meta">
-                <h4>Camel Tech</h4>
-                <ul class="tags" aria-label="Tools"><li>Next.js</li><li>Lovable</li><li>Claude Code</li></ul>
+                <h4>ForgeNest</h4>
+                <ul class="tags" aria-label="Tools"><li>Next.js</li><li>React</li><li>App Router</li></ul>
                 <div class="bento-actions">
-                  <a class="bento-live" href="https://camelai.tech/">Open live site</a>
-                  <a class="bento-details" href="./projects/?project=camel" aria-label="Read Camel Tech case study">Case study <span aria-hidden="true"></span></a>
+                  <a class="bento-live" href="https://www.forgenestinc.com/">Open live site</a>
+                  <a class="bento-details" href="./projects/?project=forgenest" aria-label="Read ForgeNest case study">Case study <span aria-hidden="true"></span></a>
                 </div>
               </div>
             </article>
@@ -595,16 +600,20 @@
               </div>
             </article>
           </div>
-          <section class="campaign-carousel" aria-labelledby="campaign-title">
+          <section class="campaign-carousel" aria-labelledby="campaign-title" data-carousel>
             <div class="campaign-header">
               <h4 id="campaign-title">Campaign graphics</h4>
-              <div class="campaign-controls" hidden>
+              <div class="carousel-controls campaign-controls" data-carousel-controls hidden>
                 <button type="button" data-slide-step="-1" aria-controls="campaign-slides" aria-label="Previous campaign"><span aria-hidden="true">‹</span></button>
-                <span class="campaign-count" role="status">1 / 4</span>
+                <span class="carousel-count campaign-count" role="status">1 / 4</span>
                 <button type="button" data-slide-step="1" aria-controls="campaign-slides" aria-label="Next campaign"><span aria-hidden="true">›</span></button>
               </div>
             </div>
-            <div class="campaign-slides" id="campaign-slides" tabindex="0" role="group" aria-label="Campaign artwork">
+            <div class="campaign-slides" id="campaign-slides" tabindex="0" role="group" aria-label="Campaign artwork" data-carousel-track>
+                <figure class="campaign-slide">
+                  <img src="assets/work/trade-growth-diplomacy.webp" alt="Conference graphics for the 2026 Roadmap for Trade, Growth and Economic Diplomacy, including the schedule, guests and venue." width="1600" height="900" loading="lazy" decoding="async" />
+                  <figcaption><strong>Roadmap for Trade, Growth &amp; Economic Diplomacy</strong><span>2026</span></figcaption>
+                </figure>
                 <figure class="campaign-slide">
                   <img src="assets/work/pushtiraj.webp" alt="Pushtiraj campaign artwork featuring Bengali headlines, feed products, farmers and fisheries." width="1080" height="1080" loading="lazy" decoding="async" />
                   <figcaption><strong>Pushtiraj</strong><span>May 2026</span></figcaption>
@@ -612,10 +621,6 @@
                 <figure class="campaign-slide">
                   <img src="assets/work/chittagong-stock-exchange.webp" alt="Chittagong Stock Exchange graphics for commodity derivatives education and a live learning session." width="1080" height="1080" loading="lazy" decoding="async" />
                   <figcaption><strong>Chittagong Stock Exchange</strong><span>May 2026</span></figcaption>
-                </figure>
-                <figure class="campaign-slide">
-                  <img src="assets/work/trade-growth-diplomacy.webp" alt="Conference graphics for the 2026 Roadmap for Trade, Growth and Economic Diplomacy, including the schedule, guests and venue." width="1600" height="900" loading="lazy" decoding="async" />
-                  <figcaption><strong>Roadmap for Trade, Growth &amp; Economic Diplomacy</strong><span>2026</span></figcaption>
                 </figure>
                 <figure class="campaign-slide">
                   <img src="assets/work/ark-commodities.webp" alt="ARK Commodities graphics featuring agricultural sourcing, shipping and global trade." width="1080" height="1080" loading="lazy" decoding="async" />
@@ -783,6 +788,6 @@
       </nav>
     </footer>
     <script src="./script.js" defer></script>
-    <script src="./framer-layout.js?v=workforce-campaigns-3" defer></script>
+    <script src="./framer-layout.js?v=teal-motion-4" defer></script>
   </body>
 </html>

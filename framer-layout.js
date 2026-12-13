@@ -81,6 +81,15 @@ if ("IntersectionObserver" in window) {
   motionObserver.observe(hero);
   motionObserver.observe(stack);
 
+  const entranceObserver = new IntersectionObserver((entries, observer) => {
+    for (const {target, isIntersecting} of entries) {
+      if (!isIntersecting) continue;
+      if (!motionPreference.matches) target.classList.add("has-entered-view");
+      observer.unobserve(target);
+    }
+  }, {rootMargin: "0px 0px -24px", threshold: 0.08});
+  document.querySelectorAll(".section-heading, .bento-section > h3, .bento-card, .testimonial-grid, .campaign-header, .experience-row, .contact-intro, .contact-form").forEach((item) => entranceObserver.observe(item));
+
   const galleryObserver = new IntersectionObserver((entries) => {
     for (const {target, isIntersecting} of entries) {
       if (isIntersecting) visibleMedia.add(target);
@@ -97,39 +106,38 @@ if ("IntersectionObserver" in window) {
   stack.classList.add("is-visible");
 }
 
-const campaignSlides = document.querySelector("#campaign-slides");
-const campaignControls = document.querySelector(".campaign-controls");
-
-if (campaignSlides && campaignControls) {
-  const slides = [...campaignSlides.children];
-  const buttons = [...campaignControls.querySelectorAll("button")];
-  const count = campaignControls.querySelector(".campaign-count");
+document.querySelectorAll("[data-carousel]").forEach((carousel) => {
+  const track = carousel.querySelector("[data-carousel-track]");
+  const controls = carousel.querySelector("[data-carousel-controls]");
+  const slides = [...track.children];
+  const buttons = [...controls.querySelectorAll("button")];
+  const count = controls.querySelector(".carousel-count");
   let activeSlide = 0;
 
-  function updateCampaign() {
-    activeSlide = Math.min(slides.length - 1, Math.round(campaignSlides.scrollLeft / campaignSlides.clientWidth));
+  function updateCarousel() {
+    activeSlide = Math.min(slides.length - 1, Math.max(0, Math.round(track.scrollLeft / track.clientWidth)));
     const label = `${activeSlide + 1} / ${slides.length}`;
     if (count.textContent !== label) count.textContent = label;
     buttons[0].setAttribute("aria-disabled", String(activeSlide === 0));
     buttons[1].setAttribute("aria-disabled", String(activeSlide === slides.length - 1));
   }
 
-  function showCampaign(index) {
+  function showSlide(index) {
     const target = slides[Math.max(0, Math.min(slides.length - 1, index))];
-    campaignSlides.scrollTo({left: target.offsetLeft, behavior: motionPreference.matches ? "instant" : "smooth"});
+    track.scrollTo({left: target.offsetLeft, behavior: motionPreference.matches ? "instant" : "smooth"});
   }
 
   buttons.forEach((button) => button.addEventListener("click", () => {
-    showCampaign(activeSlide + Number(button.dataset.slideStep));
+    showSlide(activeSlide + Number(button.dataset.slideStep));
   }));
-  campaignSlides.addEventListener("scroll", updateCampaign, {passive: true});
-  campaignSlides.addEventListener("keydown", (event) => {
+  track.addEventListener("scroll", updateCarousel, {passive: true});
+  track.addEventListener("keydown", (event) => {
     const destinations = {ArrowLeft: activeSlide - 1, ArrowRight: activeSlide + 1, Home: 0, End: slides.length - 1};
     if (Object.hasOwn(destinations, event.key)) {
       event.preventDefault();
-      showCampaign(destinations[event.key]);
+      showSlide(destinations[event.key]);
     }
   });
-  updateCampaign();
-  campaignControls.hidden = false;
-}
+  updateCarousel();
+  controls.hidden = false;
+});
