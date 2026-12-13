@@ -46,8 +46,8 @@
       content="https://amubin.vercel.app/assets/profile-hero.jpg"
     />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <link rel="stylesheet" href="./styles.css?v=project-gallery-1" />
-    <link rel="stylesheet" href="./framer-layout.css?v=project-gallery-1" />
+    <link rel="stylesheet" href="./styles.css?v=portfolio-studies-2" />
+    <link rel="stylesheet" href="./framer-layout.css?v=portfolio-studies-2" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -93,6 +93,11 @@
     </header>
     <main id="main">
       <section class="framer-hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-name-marquee" aria-hidden="true">
+          <div class="hero-name-track">
+            <span>Abdullah Al Mubin</span><span>Abdullah Al Mubin</span><span>Abdullah Al Mubin</span>
+          </div>
+        </div>
         <div class="framer-shapes" aria-hidden="true">
           <img class="shape shape-pyramid" src="assets/pyramid.webp" alt="" width="220" height="220" />
           <img class="shape shape-sphere" src="assets/sphere.webp" alt="" width="220" height="220" />
@@ -258,12 +263,6 @@
         <div class="section-heading">
           <h2 id="work-title">Projects</h2>
         </div>
-        <nav class="work-jumps" aria-label="Browse projects">
-          <a href="#featured-work">Featured</a>
-          <a href="#build-work">Live websites</a>
-          <a href="#design-work">Interface design</a>
-          <a href="#visual-work">Brand &amp; motion</a>
-        </nav>
         <section class="bento-section" id="featured-work" aria-labelledby="featured-work-title">
           <h3 id="featured-work-title">Featured projects</h3>
           <div class="bento-grid">
@@ -368,6 +367,32 @@
         <section class="bento-section" id="design-work" aria-labelledby="design-work-title">
           <h3 id="design-work-title">Interface design</h3>
           <div class="bento-grid">
+            <article class="bento-card" id="saas">
+              <a class="bento-media" href="./projects/?project=saas" aria-label="View case study for SaaS Landing Pages">
+                <img src="assets/work/saas.webp" alt="SaaS Landing Pages Figma preview" width="800" height="530" loading="lazy" />
+              </a>
+              <div class="bento-meta">
+                <h4>SaaS Landing Pages</h4>
+                <ul class="tags" aria-label="Tools"><li>Figma</li></ul>
+                <div class="bento-actions">
+                  <a class="bento-live" href="https://www.figma.com/design/Kny8aIV4wefs7w8Whwn2oh/SaaS-Landing-Pages?node-id=0-1">View on Figma</a>
+                  <a class="bento-details" href="./projects/?project=saas" aria-label="Read SaaS Landing Pages case study">Case study <span aria-hidden="true"></span></a>
+                </div>
+              </div>
+            </article>
+            <article class="bento-card" id="templates">
+              <a class="bento-media" href="./projects/?project=templates" aria-label="View case study for Modern Landing Page Templates">
+                <img src="assets/work/templates.webp" alt="Modern Landing Page Templates Figma preview" width="800" height="530" loading="lazy" />
+              </a>
+              <div class="bento-meta">
+                <h4>Modern Landing Page Templates</h4>
+                <ul class="tags" aria-label="Tools"><li>Figma</li></ul>
+                <div class="bento-actions">
+                  <a class="bento-live" href="https://www.figma.com/design/rKg7rZNc5n8OXnIb14rJab/Modern-Landing-Page-Templates?node-id=3214-32">View on Figma</a>
+                  <a class="bento-details" href="./projects/?project=templates" aria-label="Read Modern Landing Page Templates case study">Case study <span aria-hidden="true"></span></a>
+                </div>
+              </div>
+            </article>
             <article class="bento-card" id="lumere">
               <a class="bento-media" href="./projects/?project=lumere" aria-label="View case study for Lumere Product Design">
                 <img src="assets/work/lumere.webp" alt="Lumere Product Details Page Figma preview" width="800" height="530" loading="lazy" />
@@ -383,7 +408,7 @@
             </article>
             <article class="bento-card" id="bazarpay">
               <a class="bento-media" href="./projects/?project=bazarpay" aria-label="View case study for Bazarpay Wholesaler">
-                <img src="assets/work/bazarpay.webp" alt="Bazarpay Wholesaler Figma preview" width="800" height="530" loading="lazy" />
+                <img src="assets/work/bazarpay-mockup.webp" width="736" height="548" alt="Two Bazarpay Wholesaler mobile app screens in device mockups" loading="lazy" />
               </a>
               <div class="bento-meta">
                 <h4>Bazarpay Wholesaler</h4>
@@ -409,7 +434,7 @@
             </article>
             <article class="bento-card" id="modular">
               <a class="bento-media" href="./projects/?project=modular" aria-label="View case study for Modular Design System">
-                <img src="assets/work/modular.webp" alt="Modular Design System Figma preview" width="800" height="530" loading="lazy" />
+                <img src="assets/work/modular.webp" alt="Modular UI component library shown in a layered mockup" width="808" height="632" loading="lazy" />
               </a>
               <div class="bento-meta">
                 <h4>Modular Design System</h4>
@@ -417,32 +442,6 @@
                 <div class="bento-actions">
                   <a class="bento-live" href="https://www.figma.com/design/D6G1fsDICi1MUVACIfrajO/Modular-Design-System">View on Figma</a>
                   <a class="bento-details" href="./projects/?project=modular" aria-label="Read Modular Design System case study">Case study <span aria-hidden="true"></span></a>
-                </div>
-              </div>
-            </article>
-            <article class="bento-card" id="templates">
-              <a class="bento-media" href="./projects/?project=templates" aria-label="View case study for Modern Landing Page Templates">
-                <img src="assets/work/templates.webp" alt="Modern Landing Page Templates Figma preview" width="800" height="530" loading="lazy" />
-              </a>
-              <div class="bento-meta">
-                <h4>Modern Landing Page Templates</h4>
-                <ul class="tags" aria-label="Tools"><li>Figma</li></ul>
-                <div class="bento-actions">
-                  <a class="bento-live" href="https://www.figma.com/design/rKg7rZNc5n8OXnIb14rJab/Modern-Landing-Page-Templates?node-id=3214-32">View on Figma</a>
-                  <a class="bento-details" href="./projects/?project=templates" aria-label="Read Modern Landing Page Templates case study">Case study <span aria-hidden="true"></span></a>
-                </div>
-              </div>
-            </article>
-            <article class="bento-card" id="saas">
-              <a class="bento-media" href="./projects/?project=saas" aria-label="View case study for SaaS Landing Pages">
-                <img src="assets/work/saas.webp" alt="SaaS Landing Pages Figma preview" width="800" height="530" loading="lazy" />
-              </a>
-              <div class="bento-meta">
-                <h4>SaaS Landing Pages</h4>
-                <ul class="tags" aria-label="Tools"><li>Figma</li></ul>
-                <div class="bento-actions">
-                  <a class="bento-live" href="https://www.figma.com/design/Kny8aIV4wefs7w8Whwn2oh/SaaS-Landing-Pages?node-id=0-1">View on Figma</a>
-                  <a class="bento-details" href="./projects/?project=saas" aria-label="Read SaaS Landing Pages case study">Case study <span aria-hidden="true"></span></a>
                 </div>
               </div>
             </article>
@@ -482,6 +481,42 @@
                 <div class="bento-actions">
                   <a class="bento-live" href="https://dribbble.com/shots/26049159-File-Management-Dashboard-UI-Design">View on Dribbble</a>
                   <a class="bento-details" href="./projects/?project=file-dashboard" aria-label="Read File Management Dashboard case study">Case study <span aria-hidden="true"></span></a>
+                </div>
+              </div>
+            </article>
+            <article class="bento-card" id="kraftbase">
+              <a class="bento-media" href="./projects/?project=kraftbase" aria-label="View case study for Kraftbase Project Management">
+                <img src="assets/work/kraftbase.webp" width="1400" height="1001" alt="Kraftbase project dashboard mockup on a laptop" loading="lazy" />
+              </a>
+              <div class="bento-meta">
+                <h4>Kraftbase Project Management</h4>
+                <ul class="tags" aria-label="Project type"><li>Dashboard design</li></ul>
+                <div class="bento-actions">
+                  <a class="bento-details" href="./projects/?project=kraftbase" aria-label="Read Kraftbase Project Management case study">Case study <span aria-hidden="true"></span></a>
+                </div>
+              </div>
+            </article>
+            <article class="bento-card" id="clarity">
+              <a class="bento-media" href="./projects/?project=clarity" aria-label="View case study for Clarity SaaS UI Design">
+                <img src="assets/work/clarity.webp" width="1389" height="1050" alt="Clarity marketing and dashboard mockups" loading="lazy" />
+              </a>
+              <div class="bento-meta">
+                <h4>Clarity SaaS UI Design</h4>
+                <ul class="tags" aria-label="Project type"><li>SaaS interface design</li></ul>
+                <div class="bento-actions">
+                  <a class="bento-details" href="./projects/?project=clarity" aria-label="Read Clarity SaaS UI Design case study">Case study <span aria-hidden="true"></span></a>
+                </div>
+              </div>
+            </article>
+            <article class="bento-card" id="terraspace">
+              <a class="bento-media" href="./projects/?project=terraspace" aria-label="View case study for TerraSpace">
+                <img src="assets/work/terraspace.webp" width="1400" height="1050" alt="TerraSpace property landing page and listings mockups" loading="lazy" />
+              </a>
+              <div class="bento-meta">
+                <h4>TerraSpace</h4>
+                <ul class="tags" aria-label="Project type"><li>Independent design recreation</li></ul>
+                <div class="bento-actions">
+                  <a class="bento-details" href="./projects/?project=terraspace" aria-label="Read TerraSpace case study">Case study <span aria-hidden="true"></span></a>
                 </div>
               </div>
             </article>
@@ -690,6 +725,6 @@
       </nav>
     </footer>
     <script src="./script.js" defer></script>
-    <script src="./framer-layout.js?v=project-gallery-1" defer></script>
+    <script src="./framer-layout.js?v=portfolio-studies-2" defer></script>
   </body>
 </html>

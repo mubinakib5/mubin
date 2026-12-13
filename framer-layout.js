@@ -1,30 +1,22 @@
 const menuToggle = document.querySelector(".framer-menu");
 const navLinks = [...document.querySelectorAll(".framer-nav a")];
+const hero = document.querySelector(".framer-hero");
 const shapes = document.querySelector(".framer-shapes");
 const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
 const notes = [...document.querySelectorAll(".framer-notes p")];
 const stack = document.querySelector(".stack-marquee");
-const galleryLinks = [...document.querySelectorAll(".work-jumps a")];
-const gallerySections = galleryLinks.map((link) => document.querySelector(link.hash));
 const galleryMedia = document.querySelectorAll("#featured-work .bento-media, #build-work .bento-media, #design-work .bento-media");
 const visibleMedia = new Set();
 let scrollUpdate = 0;
 
 function updateGallery() {
-  const activationLine = innerWidth <= 620 ? 100 : 150;
-  const activeIndex = gallerySections.findLastIndex((section) => section.getBoundingClientRect().top <= activationLine);
-  galleryLinks.forEach((link, index) => {
-    if (index === activeIndex) link.setAttribute("aria-current", "location");
-    else link.removeAttribute("aria-current");
-  });
-
   if (motionPreference.matches) return;
 
   const viewportHeight = document.documentElement.clientHeight;
   const offsets = [...visibleMedia].map((media) => {
     const bounds = media.getBoundingClientRect();
     const progress = (bounds.top + bounds.height / 2) / viewportHeight - 0.5;
-    const limit = Math.min(bounds.height * 0.025, 13);
+    const limit = Math.min(bounds.height * 0.014, 8);
     return Math.max(-limit, Math.min(limit, progress * limit * 2));
   });
   [...visibleMedia].forEach((media, index) => {
@@ -81,9 +73,13 @@ scheduleFramerLayout();
 
 
 if ("IntersectionObserver" in window) {
-  new IntersectionObserver(([entry]) => {
-    stack.classList.toggle("is-visible", entry.isIntersecting);
-  }).observe(stack);
+  const motionObserver = new IntersectionObserver((entries) => {
+    for (const {target, isIntersecting} of entries) {
+      target.classList.toggle("is-visible", isIntersecting);
+    }
+  });
+  motionObserver.observe(hero);
+  motionObserver.observe(stack);
 
   const galleryObserver = new IntersectionObserver((entries) => {
     for (const {target, isIntersecting} of entries) {
@@ -97,5 +93,6 @@ if ("IntersectionObserver" in window) {
     if (!media.closest("#cakes-concealed")) galleryObserver.observe(media);
   });
 } else {
+  hero.classList.add("is-visible");
   stack.classList.add("is-visible");
 }

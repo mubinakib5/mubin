@@ -6,24 +6,26 @@
     <meta name="robots" content="noindex, nofollow" />
     <title>Case study | Abdullah Al Mubin</title>
     <link rel="icon" href="../favicon.svg" />
-    <link rel="stylesheet" href="../styles.css?v=project-gallery-1" />
-    <link rel="stylesheet" href="../framer-layout.css?v=project-gallery-1" />
+    <link rel="stylesheet" href="../styles.css?v=portfolio-studies-2" />
+    <link rel="stylesheet" href="../framer-layout.css?v=portfolio-studies-2" />
   </head>
   <body class="framer-layout">
     <main class="case-page container">
       <nav aria-label="Case study navigation"><a class="text-link" href="../#work">All projects</a><a class="text-link" href="../#contact">Contact</a></nav>
       <article id="case-content" hidden>
-        <header>
+        <header class="case-header">
           <p class="eyebrow" id="case-role"></p>
           <h1 id="case-title"></h1>
+          <p class="case-lead" id="case-lead"></p>
           <ul class="tags" id="case-tools" aria-label="Tools"></ul>
         </header>
         <figure class="case-visual"><img id="case-image" alt="" /></figure>
-        <section class="case-summary" aria-labelledby="case-summary-title">
-          <h2 id="case-summary-title">Project overview</h2>
-          <div id="case-summary"></div>
-          <div class="bento-actions" id="case-links"></div>
-        </section>
+        <div class="case-narrative" id="case-narrative"></div>
+        <figure class="case-visual case-secondary" id="case-secondary" hidden><img alt="" loading="lazy" /></figure>
+        <footer class="case-footer">
+          <div class="bento-actions" id="case-links" aria-label="Project links"></div>
+          <a class="text-link" id="case-return" href="../#work">Back to projects</a>
+        </footer>
       </article>
       <p id="case-fallback">Choose a project from <a class="text-link" href="../#work">the portfolio</a>.</p>
     </main>
@@ -32,10 +34,6 @@
   "forgenest": {
     "title": "ForgeNest",
     "role": "Camel Tech · Web development",
-    "summary": [
-      "I built ForgeNest’s public website while working at Camel Tech. It introduces the manufacturing platform and gives visitors routes into its systems, software, industries, and news.",
-      "Next.js App Router gives those topics dedicated, linkable pages. React components suit the interactive platform tabs and configuration views, where visitors can compare details without leaving the page."
-    ],
     "image": "assets/work/forgenest.webp",
     "alt": "ForgeNest live website",
     "tags": [
@@ -48,15 +46,30 @@
         "url": "https://www.forgenestinc.com/",
         "label": "Open live site"
       }
+    ],
+    "lead": "ForgeNest needed a public site that could explain a manufacturing platform to people arriving with very different levels of technical context. I built the site while working at Camel Tech.",
+    "sections": [
+      [
+        "The navigation",
+        "I gave systems, software, industries and news separate places in the site. A visitor interested in a particular industry can go straight to that context, while someone researching the underlying platform can reach the technical content directly."
+      ],
+      [
+        "How the platform is presented",
+        "The top of the page establishes what ForgeNest does. The deeper sections organize the product into concrete capabilities and configurations. The platform tabs let visitors compare related material without losing their place or moving between several pages."
+      ],
+      [
+        "How I built it",
+        "I used Next.js App Router for separately addressable pages and React components for interactive tabs and configuration views. Shared navigation and page structure keep the experience consistent while giving each topic room for its own explanation."
+      ],
+      [
+        "What shipped",
+        "The public site gives prospects and partners distinct paths into the platform and the company. The live link shows the routed pages and their interactive sections."
+      ]
     ]
   },
   "cakes-concealed": {
     "title": "Cakes Concealed",
     "role": "Shopify storefront · Figma design",
-    "summary": [
-      "I designed the Shopify storefront in Figma, working on the visual hierarchy and how shoppers move from browsing the catalog to viewing products.",
-      "The image is from the live storefront’s product catalog."
-    ],
     "image": "assets/work/cakes-concealed.webp",
     "alt": "Product photograph from the Cakes Concealed storefront",
     "tags": [
@@ -68,15 +81,30 @@
         "url": "https://cakesconcealed.com/",
         "label": "Open live site"
       }
+    ],
+    "lead": "I designed the Shopify storefront in Figma, with the catalog and product detail experience in mind. My role covered the storefront design.",
+    "sections": [
+      [
+        "The shopping task",
+        "Shoppers need to recognize products quickly, then decide which ones warrant a closer look. The storefront hierarchy puts the product and its imagery first, with the information needed to make a decision grouped around it."
+      ],
+      [
+        "From catalog to product",
+        "I treated browsing and inspecting a product as different states in the same journey. Catalog cards are intended for comparison at a glance. The product page gives the selected item more space and keeps the next step close to the information that supports it."
+      ],
+      [
+        "Designing for Shopify",
+        "Figma was where I worked through the hierarchy and the relationship between shared storefront patterns and product-specific content. The design had to accommodate a catalog whose images and copy could vary by item."
+      ],
+      [
+        "What you can view",
+        "The gallery image is a product photograph from the live catalog. The storefront link shows the site in use."
+      ]
     ]
   },
   "autobizz-shopify": {
     "title": "AutoBizz Shopify Development",
     "role": "AutoBizz · End-to-end design and development",
-    "summary": [
-      "I designed the Shopify development service page in Figma and built it in Next.js, carrying the layout and component decisions from the design into the live page.",
-      "The page organizes service details and enquiry actions into a single route within the AutoBizz website."
-    ],
     "image": "assets/work/autobizz-shopify.webp",
     "alt": "AutoBizz Shopify Development live page",
     "tags": [
@@ -88,15 +116,30 @@
         "url": "https://www.autobizz.net/services/shopify-development",
         "label": "Open live site"
       }
+    ],
+    "lead": "I designed and developed AutoBizz’s Shopify development service page, taking it from Figma to a live Next.js route.",
+    "sections": [
+      [
+        "The brief",
+        "The page had to explain what AutoBizz can build for a Shopify merchant and give interested visitors a clear way to enquire. It also needed to feel like a natural part of the broader AutoBizz site."
+      ],
+      [
+        "How I organized the page",
+        "I started with a concise service proposition and a visible next step. The sections below give people a way to work through the service in more detail before contacting the team. The illustrated service grid makes the breadth of the offering easier to scan."
+      ],
+      [
+        "From Figma to Next.js",
+        "I carried the typography, spacing, section order and reusable interface patterns into the implementation. On narrower screens, the content follows a vertical reading order and gives each action room to be used comfortably."
+      ],
+      [
+        "What shipped",
+        "The result is a live service page within the AutoBizz website, with the service information and enquiry paths available from a single route."
+      ]
     ]
   },
   "camel": {
     "title": "Camel Tech",
     "role": "Camel Tech · Software Engineer",
-    "summary": [
-      "I helped rebuild the agency’s WordPress site as a custom Next.js application using Lovable and Claude Code.",
-      "The rebuild gave services and case studies their own responsive page layouts. I worked on making the pages easier to scan by giving each a clear heading, consistent navigation, and a direct path to related work or an inquiry."
-    ],
     "image": "assets/work/camel.webp",
     "alt": "Camel Tech website preview",
     "tags": [
@@ -109,15 +152,30 @@
         "url": "https://camelai.tech/",
         "label": "Open live site"
       }
+    ],
+    "lead": "At Camel Tech, I helped rebuild the agency’s WordPress website as a custom Next.js application. The site presents the agency’s services, industries and client work.",
+    "sections": [
+      [
+        "The design problem",
+        "The agency works across several industries and offers different kinds of engagement. I helped make those paths easier to distinguish, so visitors could scan the available services, see related work and decide whether to enquire."
+      ],
+      [
+        "How the pages work",
+        "The homepage states the offer and establishes the primary enquiry action early. Service pages and case studies have dedicated layouts that give each piece of content its own hierarchy. Consistent navigation makes it easier to move between an offering and the work that illustrates it."
+      ],
+      [
+        "How I built it",
+        "The rebuild used Next.js, with Lovable and Claude Code supporting the build. I worked on the responsive application and its reusable page structures, so related sections could share visual and interaction patterns while supporting different content."
+      ],
+      [
+        "What shipped",
+        "The live agency site shows the result of the migration, including the public navigation, service presentation and inquiry path."
+      ]
     ]
   },
   "ecmarket": {
     "title": "ECMarket Solutions",
     "role": "AutoBizz · End-to-end project lead",
-    "summary": [
-      "I led this project from the first Figma designs through full-stack development in Next.js.",
-      "I turned product requirements into interface flows, designed the screens and reusable components in Figma, then carried those decisions through implementation. I also worked on the firewall setup as part of delivery."
-    ],
     "image": "assets/work/ecmarket.webp",
     "alt": "ECMarket Solutions website preview",
     "tags": [
@@ -130,15 +188,30 @@
         "url": "https://www.ecmarketsolutions.com/",
         "label": "Open live site"
       }
+    ],
+    "lead": "I led ECMarket Solutions at AutoBizz, from the initial Figma designs through full-stack implementation in Next.js and firewall setup.",
+    "sections": [
+      [
+        "The brief",
+        "ECMarket needed a site that could explain its market expansion services and lead interested businesses to a consultation. The opening proposition had to work for someone arriving without much context about the service."
+      ],
+      [
+        "From requirements to Figma",
+        "I translated product requirements into flows, screens and reusable components. I used a clear opening statement, prominent consultation action and deliberate spacing to give the visitor a quick way into the offering, with more detail available further down the page."
+      ],
+      [
+        "From design to deployment",
+        "I implemented the application in Next.js and carried the screen hierarchy and component choices into the working site. My scope also included the firewall setup as part of delivery."
+      ],
+      [
+        "What shipped",
+        "The public site presents the offer, explains the next steps and gives prospects a direct consultation path. It reflects my ownership across design, development and launch."
+      ]
     ]
   },
   "huurbaken": {
     "title": "Huurbaken",
     "role": "Freelance · Property acquisition",
-    "summary": [
-      "A bilingual website that helps owners of rented properties understand the sale process and get in touch.",
-      "The Dutch and English experiences follow the same structure. The landing page explains who Huurbaken buys from and how the process works before asking owners for their details. On mobile, the content and inquiry form follow a single-column reading order."
-    ],
     "image": "assets/work/huurbaken.webp",
     "alt": "Huurbaken website preview",
     "tags": [
@@ -152,15 +225,30 @@
         "url": "https://huurbaken-pink.vercel.app/",
         "label": "Open live site"
       }
+    ],
+    "lead": "Huurbaken is a bilingual freelance property-acquisition website for owners considering the sale of a rented home or building.",
+    "sections": [
+      [
+        "The owner’s first questions",
+        "A visitor needs to establish whether the service applies to their property, how the sale works and what information they will need to provide. I structured the page around those questions, with a clear proposition and a route into the process before asking for more detail."
+      ],
+      [
+        "The inquiry flow",
+        "The opening view introduces the offer form alongside the main message. On desktop it is part of the opening composition. On mobile the content and form follow one column, with the information ordered so that the action still makes sense without the desktop arrangement."
+      ],
+      [
+        "Two languages, one structure",
+        "The Dutch and English experiences share the same information architecture and inquiry path. The project stack includes Vite, Sanity, Supabase and Codex."
+      ],
+      [
+        "What shipped",
+        "The live demo lets visitors browse the offer and approach the inquiry flow in either language."
+      ]
     ]
   },
   "changemakers": {
     "title": "Discussion With The Changemakers",
     "role": "Freelance · Event platform",
-    "summary": [
-      "A responsive platform for a community-led event, built around storytelling and participation.",
-      "I used a clear navigation path for the timeline, participation, sponsors, and team. The hero gives visitors a quick sense of the event and shows the registration state up front. Reusable content blocks keep longer event information readable on smaller screens."
-    ],
     "image": "assets/work/changemakers.webp",
     "alt": "Discussion With The Changemakers website preview",
     "tags": [
@@ -174,14 +262,30 @@
         "url": "https://www.discussionwiththechangemakers.xyz/",
         "label": "Open live site"
       }
+    ],
+    "lead": "I built this freelance event platform to introduce Discussion With The Changemakers and make it easy to find the schedule, participation information and registration status.",
+    "sections": [
+      [
+        "The audience",
+        "Some visitors arrive wanting to understand the event and its purpose. Others already know the name and want to check the timeline, see who is involved or take part. The site gives both audiences direct paths from the opening view."
+      ],
+      [
+        "The page hierarchy",
+        "The event identity and current registration state appear up front. The navigation lets a visitor jump into the timeline, participation, sponsors or team without having to read the page in order. Reusable sections use clear headings to make longer event information easier to scan on mobile."
+      ],
+      [
+        "Implementation",
+        "The application was built with Next.js, Sanity, Supabase and Codex. I designed the presentation around repeatable event and content blocks so the longer page reads as a sequence of distinct topics."
+      ],
+      [
+        "What shipped",
+        "The live platform contains the event narrative, participation information and registration state in one place."
+      ]
     ]
   },
   "lumere": {
     "title": "Lumere Product Design",
     "role": "E-commerce design",
-    "summary": [
-      "A product page study with information architecture, mid-fidelity wireframes, a component library, and a desktop prototype."
-    ],
     "image": "assets/work/lumere.webp",
     "alt": "Lumere Product Details Page Figma preview",
     "tags": [
@@ -196,16 +300,32 @@
         "url": "https://www.behance.net/gallery/230179135/Lumere-Product-Details-Page",
         "label": "View on Behance"
       }
+    ],
+    "lead": "Lumere explores the product-details page for a skincare store. I designed the information architecture, mid-fidelity wireframes, component library and desktop prototype in Figma.",
+    "sections": [
+      [
+        "The shopping decision",
+        "A shopper needs to identify the product, see its price and options, and understand how to use it. Someone considering a skincare purchase may also need to check the ingredients or routine guidance before deciding."
+      ],
+      [
+        "Putting information in order",
+        "The main product view places imagery alongside the title, pricing, options and purchase controls. Supporting product and ingredient information has its own visual space. The arrangement allows someone to act quickly or keep reading without losing track of the item."
+      ],
+      [
+        "From wireframes to prototype",
+        "I used wireframes to settle the order of the content before refining the store’s visual treatment. Reusable controls and content components give the product page a consistent structure and a basis for applying the pattern to other products."
+      ],
+      [
+        "What you can review",
+        "The Figma file contains the design artifacts and prototype. Behance shows the visual presentation of the project."
+      ]
     ]
   },
   "bazarpay": {
     "title": "Bazarpay Wholesaler",
     "role": "Fintech UX case study",
-    "summary": [
-      "Mapped wholesaler workflows, identified usability problems, and worked through wireframes to an interactive prototype."
-    ],
-    "image": "assets/work/bazarpay.webp",
-    "alt": "Bazarpay Wholesaler Figma preview",
+    "image": "assets/work/bazarpay-mockup.webp",
+    "alt": "Two Bazarpay Wholesaler mobile screens showing welcome and dashboard states",
     "tags": [
       "Figma"
     ],
@@ -218,14 +338,34 @@
         "url": "https://www.behance.net/gallery/201439443/Bazarpay-Wholesaler-UX-Case-Study",
         "label": "View on Behance"
       }
-    ]
+    ],
+    "lead": "Bazarpay Wholesaler is a mobile fintech UX case study. I mapped wholesaler workflows, identified usability issues and worked from wireframes through to an interactive prototype.",
+    "sections": [
+      [
+        "The users and their tasks",
+        "The design is for wholesalers who need to get oriented quickly and reach common actions from a phone. The welcome experience and the working dashboard serve different purposes and are designed as distinct moments."
+      ],
+      [
+        "From welcome to dashboard",
+        "The welcome screen introduces the app with one prominent next step. The dashboard brings key information and common actions into visible groups. Blue is used to differentiate priority actions and information from surrounding controls."
+      ],
+      [
+        "Design process",
+        "I used the workflow mapping to identify which choices needed to be available early, then explored the hierarchy in wireframes. The interactive prototype connects the screens so the path can be reviewed as a sequence rather than a collection of isolated layouts."
+      ],
+      [
+        "What you can review",
+        "The device mockup shows the welcome and dashboard states together. The complete case study and Figma file are available below."
+      ]
+    ],
+    "secondary": {
+      "image": "assets/work/bazarpay.webp",
+      "alt": "Original Bazarpay Wholesaler UX case study cover"
+    }
   },
   "polio": {
     "title": "Polio CRM",
     "role": "SaaS landing page",
-    "summary": [
-      "Designed a responsive landing page that introduces the CRM and uses a clear reading order to guide visitors toward the primary action."
-    ],
     "image": "assets/work/polio.webp",
     "alt": "Polio CRM Figma preview",
     "tags": [
@@ -236,14 +376,30 @@
         "url": "https://www.figma.com/design/QEiNVAE2y6SENErNQfbW0X/Polio-CRM?node-id=109-10",
         "label": "View on Figma"
       }
+    ],
+    "lead": "Polio CRM is a responsive SaaS landing-page design that introduces the product and gives visitors a clear next step.",
+    "sections": [
+      [
+        "The brief",
+        "A CRM can be difficult to communicate through a long feature list. The first screen needs to establish the product category and then show enough of the interface to help visitors picture using it."
+      ],
+      [
+        "How the page reads",
+        "A short headline introduces the product. The interface preview provides a concrete visual reference, and subsequent groups of content expand the story in manageable pieces. The primary action remains distinct from supporting text and imagery."
+      ],
+      [
+        "Responsive design",
+        "I used a reading order that can remain intact when the page becomes narrower. Headings, previews and actions can stack without relying on their positions in the desktop layout to explain their relationship."
+      ],
+      [
+        "Deliverable",
+        "The Figma design shows the landing-page direction and the treatment of the CRM interface within the marketing page."
+      ]
     ]
   },
   "modular": {
     "title": "Modular Design System",
     "role": "Design system",
-    "summary": [
-      "A Figma library of colors, typography, grids, and reusable components covering forms, navigation, tables, and feedback states."
-    ],
     "image": "assets/work/modular.webp",
     "alt": "Modular Design System Figma preview",
     "tags": [
@@ -262,14 +418,30 @@
         "url": "https://dribbble.com/shots/26079093-Modular-Design-System",
         "label": "View on Dribbble"
       }
+    ],
+    "lead": "Modular is a Figma design system combining foundations, reusable components and interface patterns for product work.",
+    "sections": [
+      [
+        "The problem it addresses",
+        "Rebuilding common controls on every screen makes it harder to maintain consistent spacing, hierarchy and feedback. I organized the library around shared decisions that can be reused across screens with different purposes."
+      ],
+      [
+        "Foundations and components",
+        "The foundations cover color, typography and grids. The component library moves into form controls, navigation, tables and feedback states. A screen can therefore start from an established visual hierarchy and still choose the controls appropriate to its workflow."
+      ],
+      [
+        "How the pieces fit",
+        "Keeping foundations and components in one place helps connect a visual decision to where it is used. The presentation mockup shows components alongside assembled interfaces, illustrating how smaller patterns carry through to a screen."
+      ],
+      [
+        "Deliverable",
+        "The Figma file gives access to the library itself. Behance and Dribbble show how the components and screens were presented."
+      ]
     ]
   },
   "templates": {
     "title": "Modern Landing Page Templates",
     "role": "Templates & references",
-    "summary": [
-      "A showcase of landing-page layouts and a separate reference board for studying page composition."
-    ],
     "image": "assets/work/templates.webp",
     "alt": "Modern Landing Page Templates Figma preview",
     "tags": [
@@ -280,14 +452,26 @@
         "url": "https://www.figma.com/design/rKg7rZNc5n8OXnIb14rJab/Modern-Landing-Page-Templates?node-id=3214-32",
         "label": "View on Figma"
       }
+    ],
+    "lead": "Modern Landing Page Templates is a collection of layouts and a separate visual reference board for studying landing-page composition.",
+    "sections": [
+      [
+        "What I wanted to compare",
+        "Landing pages often use the same broad ingredients, such as a hero, supporting sections and a call to action. The collection makes it possible to compare which ingredients receive the most space and what changes when different sections come first."
+      ],
+      [
+        "How I used the board",
+        "I kept the templates and reference material available as distinct views. The layouts can be browsed together to compare visual tone, headline placement, product previews and how each design leads into the rest of the page."
+      ],
+      [
+        "What it supports",
+        "The file is a starting point for visual exploration and page planning. It makes it easier to decide whether a new direction needs to lead with a product image, explain an offer in words, or provide context before presenting an action."
+      ]
     ]
   },
   "saas": {
     "title": "SaaS Landing Pages",
     "role": "Curated reference library",
-    "summary": [
-      "A collection of SaaS landing pages for comparing positioning, hero sections, and how different products introduce their features."
-    ],
     "image": "assets/work/saas.webp",
     "alt": "SaaS Landing Pages Figma preview",
     "tags": [
@@ -298,14 +482,26 @@
         "url": "https://www.figma.com/design/Kny8aIV4wefs7w8Whwn2oh/SaaS-Landing-Pages?node-id=0-1",
         "label": "View on Figma"
       }
+    ],
+    "lead": "This Figma file is a curated reference library for studying how SaaS companies explain software on their landing pages.",
+    "sections": [
+      [
+        "The questions behind the collection",
+        "Each example gives a way to examine how quickly the page communicates the product and whom it is for. The board also makes the differences between product-first, copy-first and feature-first entrances easier to notice."
+      ],
+      [
+        "How I compare examples",
+        "I look at the hero proposition, placement of the first action, how much of the interface is shown, and the order in which benefits or features appear. Seeing several examples together helps isolate an approach from a single brand’s visual style."
+      ],
+      [
+        "What the file is for",
+        "The examples support early design decisions about hierarchy and page structure. The collection is a research reference for my design work, and the linked Figma file contains the original curation."
+      ]
     ]
   },
   "dark-mode": {
     "title": "Dark Mode Toggle Product Landing Page",
     "role": "Dribbble · 2.7k views",
-    "summary": [
-      "A product landing-page study that makes the switch between light and dark modes part of the interface."
-    ],
     "image": "assets/work/dark-mode.webp",
     "alt": "Dark Mode Toggle Product Landing Page preview",
     "tags": [],
@@ -314,14 +510,26 @@
         "url": "https://dribbble.com/shots/26464268-Dark-Mode-Toggle-Product-Landing-Page",
         "label": "View on Dribbble"
       }
+    ],
+    "lead": "This Dribbble study turns a light-to-dark switch into the central interaction of a product landing page.",
+    "sections": [
+      [
+        "What the interaction needs to show",
+        "A theme switch should make it easy to tell which appearance is active and what the interface will look like after the change. The page brings the switch forward so visitors can understand the behavior in context."
+      ],
+      [
+        "What stays familiar between themes",
+        "The toggle, primary actions and preview remain recognizable by their positions and hierarchy. Changing the treatment of the surfaces gives the theme change a clear visual effect while keeping the interface easy to read."
+      ],
+      [
+        "Deliverable",
+        "The published shot presents the switch alongside the landing page and interface preview. It explores communicating a visual state clearly during an interaction."
+      ]
     ]
   },
   "onboarding": {
     "title": "Duolingo Onboarding",
     "role": "Dribbble · 1.9k views",
-    "summary": [
-      "An independent concept that explores step-by-step onboarding and clear progress cues."
-    ],
     "image": "assets/work/onboarding.webp",
     "alt": "Duolingo Onboarding preview",
     "tags": [],
@@ -330,14 +538,26 @@
         "url": "https://dribbble.com/shots/26485798-Duolingo-Onboarding-Conceptual",
         "label": "View on Dribbble"
       }
+    ],
+    "lead": "This independent Duolingo onboarding concept explores the first steps into a learning app through a before-and-after visual comparison.",
+    "sections": [
+      [
+        "The first-time experience",
+        "At the start of onboarding, a user needs a quick sense of what is happening and what to do next. The concept focuses on simple first screens, a recognizable mascot and visual continuity as the flow progresses."
+      ],
+      [
+        "How I explored the change",
+        "The comparison uses the same brand context to make changes to composition and emphasis easier to see. Progress cues and a clearly prioritized next step make the sequence easier to follow as the user moves forward."
+      ],
+      [
+        "Deliverable",
+        "The Dribbble shot shows the conceptual before-and-after treatment and includes the opening screens as designed. This was a design exploration of the onboarding experience."
+      ]
     ]
   },
   "file-dashboard": {
     "title": "File Management Dashboard",
     "role": "Dribbble · 1k views",
-    "summary": [
-      "A dashboard study centered on organizing and finding files."
-    ],
     "image": "assets/work/file-dashboard.webp",
     "alt": "File Management Dashboard preview",
     "tags": [],
@@ -346,14 +566,26 @@
         "url": "https://dribbble.com/shots/26049159-File-Management-Dashboard-UI-Design",
         "label": "View on Dribbble"
       }
+    ],
+    "lead": "This dashboard study explores how people can find, recognize and organize files from a single workspace.",
+    "sections": [
+      [
+        "Balancing navigation and overview",
+        "The sidebar gives frequent destinations a consistent place. The main canvas provides a summary and uses cards or lists for the groups visitors are likely to scan first. This lets someone get oriented before looking through individual files."
+      ],
+      [
+        "How the information is shown",
+        "Repeated rows make it easier to compare file metadata across several items. Icon and color accents help distinguish categories, while spacing and alignment make the main areas of the dashboard readable at a glance."
+      ],
+      [
+        "Deliverable",
+        "The published shot shows the workspace as a UI concept, with navigation, overview and file-level information visible in one composition."
+      ]
     ]
   },
   "logofolio": {
     "title": "Logofolio",
     "role": "Brand identity",
-    "summary": [
-      "A selection of identity marks presented together to compare silhouette, spacing, and legibility across different visual directions."
-    ],
     "image": "assets/work/logofolio.webp",
     "alt": "Logofolio artwork",
     "tags": [],
@@ -362,14 +594,26 @@
         "url": "https://dribbble.com/shots/24801137-Logofolio",
         "label": "View on Dribbble"
       }
+    ],
+    "lead": "Logofolio is a collection of identity marks that explores shape, typography and recognition across several visual directions.",
+    "sections": [
+      [
+        "What I wanted to examine",
+        "A logo often needs to work as a compact symbol and as part of a larger wordmark. I look at the silhouette first, then how the wordmark’s spacing and proportions affect the mark as a whole."
+      ],
+      [
+        "One mark in context",
+        "The Raqami Universe artwork pairs an angular symbol with a two-line wordmark. The black and red create a compact focal point, while the different weights in the lettering establish the order of the name."
+      ],
+      [
+        "Deliverable",
+        "The Dribbble collection presents the identities together, making it easier to see how different forms, weights and configurations handle the same basic problem of recognition."
+      ]
     ]
   },
   "poster": {
     "title": "Poster Design",
     "role": "Graphic design",
-    "summary": [
-      "A poster design study focused on typography, contrast, and the order in which the eye reads the composition."
-    ],
     "image": "assets/work/poster.webp",
     "alt": "Poster Design artwork",
     "tags": [],
@@ -378,14 +622,26 @@
         "url": "https://dribbble.com/shots/24336410-Poster-Design",
         "label": "View on Dribbble"
       }
+    ],
+    "lead": "This poster study uses portrait photography, warm contrast and typography to create a single composition around the Oppenheimer subject.",
+    "sections": [
+      [
+        "The focal point",
+        "The portrait is the immediate point of entry. The brightest accents and strongest framing draw attention to the face, while the surrounding texture creates a visual field that supports the image."
+      ],
+      [
+        "Type and reading order",
+        "The title sits low in the composition so it follows the portrait as the next element to read. Spacing and contrast give it enough separation from the image to stay legible while keeping both elements part of the same piece."
+      ],
+      [
+        "Deliverable",
+        "The published poster shows the final composition as a graphic design study. It illustrates how lighting, crop and typographic placement can establish a visual hierarchy in a single frame."
+      ]
     ]
   },
   "motion": {
     "title": "Sign Up Page Motion UI",
     "role": "Motion design",
-    "summary": [
-      "A sign-up interface motion study that explores how transitions can connect form states and preserve context."
-    ],
     "image": "assets/work/motion.webp",
     "alt": "Sign Up Page Motion UI artwork",
     "tags": [],
@@ -394,10 +650,102 @@
         "url": "https://dribbble.com/shots/26487534-Sign-Up-Page-Motion-UI",
         "label": "View on Dribbble"
       }
+    ],
+    "lead": "This sign-up interface study explores how movement can connect moments in a form while keeping the next action clear.",
+    "sections": [
+      [
+        "The starting point",
+        "Sign-up flows contain several inputs and decisions, so the interface needs a stable place for each control. The layout gives the fields a dedicated column and places the atmospheric purple treatment in a separate panel."
+      ],
+      [
+        "Where motion helps",
+        "I explored transitions as a way to preserve context between interface states. The surrounding composition establishes continuity while the form area stays the focus for reading, entering information and choosing the next action."
+      ],
+      [
+        "Deliverable",
+        "The Dribbble presentation shows the interface and its motion treatment. The still in the portfolio highlights the separation between the visual panel and the working form."
+      ]
+    ]
+  },
+  "kraftbase": {
+    "title": "Kraftbase Project Management",
+    "role": "Interface design · Dashboard concept",
+    "image": "assets/work/kraftbase.webp",
+    "alt": "Project dashboard with a schedule, overview metrics and task detail cards",
+    "tags": [],
+    "links": [],
+    "lead": "Kraftbase is a project-management dashboard design study. The mockup focuses on how someone might understand the state of a project and act on individual work items from a shared workspace.",
+    "sections": [
+      [
+        "The design problem",
+        "Project work lives at different levels of detail. A lead needs a quick overview of workload and progress, while someone carrying out a task needs to see its status, timing and context."
+      ],
+      [
+        "Overview and detail",
+        "The dashboard groups key numbers near the top and gives the timeline a larger canvas below. Status colors distinguish work items along the timeline. The floating detail cards in the presentation show how task-level information belongs alongside the wider schedule."
+      ],
+      [
+        "Keeping the workspace legible",
+        "The sidebar keeps the main destinations in a consistent place. The dashboard uses lighter surfaces and a limited set of accent colors so that status and priority stand out against the volume of information on screen."
+      ],
+      [
+        "Deliverable",
+        "The cover presents the dashboard as a design study. It shows the relationship between navigation, project overview, schedule and task details."
+      ]
+    ]
+  },
+  "clarity": {
+    "title": "Clarity SaaS UI Design",
+    "role": "Interface design · SaaS concept",
+    "image": "assets/work/clarity.webp",
+    "alt": "Clarity security product website and dashboard mockups",
+    "tags": [],
+    "links": [],
+    "lead": "Clarity is a SaaS interface design study that pairs a public-facing security product site with a preview of the product dashboard.",
+    "sections": [
+      [
+        "Two audiences, two reading patterns",
+        "The landing page welcomes someone who may be learning what the product does. The dashboard is designed for someone already using it, who needs to find signals and read a change over time."
+      ],
+      [
+        "How the pieces connect",
+        "I used a concise proposition and a prominent product preview on the marketing side. The dashboard composition gives charts a clear plot area and groups numeric indicators above it. Purple accents connect the two surfaces and help indicate product emphasis."
+      ],
+      [
+        "Making complex visuals easier to scan",
+        "The bright interface sits on a dark backing in the mockup so the screen boundaries are immediately apparent. Within the layouts, whitespace and restrained color keep the major content groups distinct."
+      ],
+      [
+        "Deliverable",
+        "The mockup shows public-facing positioning and product UI together, so the design can be reviewed across both contexts."
+      ]
+    ]
+  },
+  "terraspace": {
+    "title": "TerraSpace",
+    "role": "Interface design · Independent recreation",
+    "image": "assets/work/terraspace.webp",
+    "alt": "TerraSpace real estate landing page and listing designs",
+    "tags": [],
+    "links": [],
+    "lead": "TerraSpace is an independent recreation study of a real-estate landing page. It explores the transition from a brand-led first impression to property discovery.",
+    "sections": [
+      [
+        "The visitor’s path",
+        "Some visitors want to know what kind of properties the site represents. Others arrive ready to compare listings. The design uses an image-led hero to set the context and then gives property information a more structured presentation."
+      ],
+      [
+        "Visual decisions",
+        "Architectural imagery anchors the opening view. A soft blue palette lets the photography carry more of the visual weight. The property cards use a repeated image-and-detail pattern, making it easier to compare listings as the page becomes denser."
+      ],
+      [
+        "What the mockup shows",
+        "The layered presentation puts the landing screen next to supporting discovery content. The two views make it possible to compare how the same brand language works for a large hero and for smaller, more functional listing cards."
+      ]
     ]
   }
 }
     </script>
-    <script src="./case.js" defer></script>
+    <script src="./case.js?v=portfolio-studies-2" defer></script>
   </body>
 </html>
