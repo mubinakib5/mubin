@@ -96,3 +96,40 @@ if ("IntersectionObserver" in window) {
   hero.classList.add("is-visible");
   stack.classList.add("is-visible");
 }
+
+const campaignSlides = document.querySelector("#campaign-slides");
+const campaignControls = document.querySelector(".campaign-controls");
+
+if (campaignSlides && campaignControls) {
+  const slides = [...campaignSlides.children];
+  const buttons = [...campaignControls.querySelectorAll("button")];
+  const count = campaignControls.querySelector(".campaign-count");
+  let activeSlide = 0;
+
+  function updateCampaign() {
+    activeSlide = Math.min(slides.length - 1, Math.round(campaignSlides.scrollLeft / campaignSlides.clientWidth));
+    const label = `${activeSlide + 1} / ${slides.length}`;
+    if (count.textContent !== label) count.textContent = label;
+    buttons[0].setAttribute("aria-disabled", String(activeSlide === 0));
+    buttons[1].setAttribute("aria-disabled", String(activeSlide === slides.length - 1));
+  }
+
+  function showCampaign(index) {
+    const target = slides[Math.max(0, Math.min(slides.length - 1, index))];
+    campaignSlides.scrollTo({left: target.offsetLeft, behavior: motionPreference.matches ? "instant" : "smooth"});
+  }
+
+  buttons.forEach((button) => button.addEventListener("click", () => {
+    showCampaign(activeSlide + Number(button.dataset.slideStep));
+  }));
+  campaignSlides.addEventListener("scroll", updateCampaign, {passive: true});
+  campaignSlides.addEventListener("keydown", (event) => {
+    const destinations = {ArrowLeft: activeSlide - 1, ArrowRight: activeSlide + 1, Home: 0, End: slides.length - 1};
+    if (Object.hasOwn(destinations, event.key)) {
+      event.preventDefault();
+      showCampaign(destinations[event.key]);
+    }
+  });
+  updateCampaign();
+  campaignControls.hidden = false;
+}
