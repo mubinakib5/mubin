@@ -46,8 +46,8 @@
       content="https://amubin.vercel.app/assets/profile-hero.jpg"
     />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <link rel="stylesheet" href="./styles.css?v=landing-designs-5" />
-    <link rel="stylesheet" href="./framer-layout.css?v=landing-designs-5" />
+    <link rel="stylesheet" href="./styles.css?v=compact-nav-6" />
+    <link rel="stylesheet" href="./framer-layout.css?v=compact-nav-6" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -81,7 +81,7 @@
   <body class="framer-layout">
     <a class="skip" href="#main">Skip to content</a>
     <header class="framer-header">
-      <button class="framer-menu" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Toggle navigation" hidden><span></span><span></span></button>
+      <button class="framer-menu" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Open menu" hidden><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
       <nav class="framer-nav" id="site-navigation" aria-label="Main navigation">
         <a href="#home" aria-current="location">Home</a>
         <a href="#about">About</a>
@@ -110,8 +110,10 @@
           <h1 id="hero-title">Hi, I'm <em>Mubin</em>!</h1>
           <p>UI/UX &amp; Full-Stack Development</p>
           <img class="framer-portrait" src="assets/framer-portrait.webp" alt="Abdullah Al Mubin" width="280" height="280" fetchpriority="high" />
-          <a class="framer-proof" href="#recommendations"><span aria-hidden="true"><img src="assets/framer-avatar-1.webp" alt="" width="29" height="29" /><img src="assets/framer-avatar-2.webp" alt="" width="29" height="29" /><img src="assets/framer-avatar-3.webp" alt="" width="29" height="29" /></span> Client recommendations</a>
-          <a class="framer-cta" href="#contact"><span>Let's Work Together!</span><span>Contact Me</span></a>
+          <div class="framer-hero-actions">
+            <a class="framer-cta" href="#contact">Let's work together</a>
+            <a class="framer-proof" href="#recommendations">Read recommendations</a>
+          </div>
         </div>
       </section>
       <section class="framer-section container" id="about" aria-labelledby="about-title">
@@ -810,6 +812,6 @@
       </nav>
     </footer>
     <script src="./script.js" defer></script>
-    <script src="./framer-layout.js?v=landing-designs-5" defer></script>
+    <script src="./framer-layout.js?v=compact-nav-6" defer></script>
   </body>
 </html>
